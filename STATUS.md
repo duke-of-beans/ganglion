@@ -1,13 +1,13 @@
 # GANGLION — STATUS
 
 Status: infra
-Last Updated: 2026-11-28
-Last Recorded: wo-20261128-1c1513b9 — ganglion-effector deploys failing since #186
+Last Updated: 2026-11-29
+Last Recorded: wo-20261129-ea7e919b — G7 fleet worker may make venvs, pip install and manage files under D:\Datasets and D:\Projects
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-11-28T12:45:47.953Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-11-29T12:45:35.330Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
@@ -39,6 +39,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-11-29 `wo-20261129-ea7e919b` **G7 fleet worker may make venvs, pip install and manage files under D:\Datasets and D:\Projects** (ganglion) — [duke-of-beans/ganglion-private#193](https://github.com/duke-of-beans/ganglion-private/pull/193) · merged, checks green, deployed
 - 2026-11-28 `wo-20261128-1c1513b9` **ganglion-effector deploys failing since #186** (ganglion) — [duke-of-beans/ganglion-private#190](https://github.com/duke-of-beans/ganglion-private/pull/190), [duke-of-beans/ganglion-private#192](https://github.com/duke-of-beans/ganglion-private/pull/192) · merged, checks green, deployed
 - 2026-11-28 `wo-20261128-6f240816` **Fleet runs in repos with no verifier land on the plane's gates instead of holding for David** (ganglion) — [duke-of-beans/ganglion-private#183](https://github.com/duke-of-beans/ganglion-private/pull/183) · merged, checks green, deployed
 - 2026-11-28 `wo-20261125-dd0e65b9` **Agent skills pack: security-audit-skill, ponytail, impeccable** (ganglion) — [duke-of-beans/ops-context#263](https://github.com/duke-of-beans/ops-context/pull/263) · merged, checks green
@@ -88,7 +89,6 @@ None.
 - 2026-11-19 `wo-20261119-db0e8b08` **Dispatches go through the router: pick lane and model per job, not a fixed default** (ganglion) — every child order is verified, recorded, cancelled or superseded
 - 2026-11-19 `wo-20261119-5e1b10b4` **Effector lands its own work: a finished Claude-lane job opens its PR through the git plane at once** (ganglion) — [duke-of-beans/ganglion-private#118](https://github.com/duke-of-beans/ganglion-private/pull/118) · merged, checks green, deployed
 - 2026-11-19 `wo-20261119-95086160` **G7 memory: page file, governor, WSL reclaim** (ganglion) — [duke-of-beans/ganglion-private#120](https://github.com/duke-of-beans/ganglion-private/pull/120), [duke-of-beans/ganglion-private#121](https://github.com/duke-of-beans/ganglion-private/pull/121) · merged, checks green, deployed
-- 2026-11-19 `wo-20261118-e9418cac` **Preflight for money and step caps** (ganglion) — [duke-of-beans/ganglion-private#110](https://github.com/duke-of-beans/ganglion-private/pull/110) · merged, checks green, deployed
 
-<!-- work-orders:recorded wo-20261118-0b8ca881 wo-20261118-1fc04028 wo-20261118-2e0f38c0 wo-20261118-4b298de0 wo-20261118-e9418cac wo-20261119-5e1b10b4 wo-20261119-66421506 wo-20261119-740b54cc wo-20261119-805c13c7 wo-20261119-8f343aa5 wo-20261119-95086160 wo-20261119-db0e8b08 wo-20261120-0deeb8d6 wo-20261120-137423a8 wo-20261120-286d38b9 wo-20261120-2a0aeaa1 wo-20261120-35dea016 wo-20261120-37d32d2e wo-20261120-3dd823e3 wo-20261120-40b52cc7 wo-20261120-4d3f4f6e wo-20261120-5afd84bd wo-20261120-671bc754 wo-20261120-7552f300 wo-20261120-88dc5182 wo-20261120-91ac000a wo-20261120-94fc6df3 wo-20261120-9c377f35 wo-20261120-a2a261b5 wo-20261120-afeca958 wo-20261120-bb84dbb5 wo-20261120-c1a24f1c wo-20261120-e2b3c944 wo-20261120-e879f843 wo-20261120-ef91bd23 wo-20261120-f34ef6a6 wo-20261120-f788858f wo-20261121-40133c93 wo-20261121-411c8a3d wo-20261122-04ab39b5 wo-20261122-c4e7fcf1 wo-20261122-e88ed889 wo-20261125-6fdbd90f wo-20261125-744de24f wo-20261125-bc75443a wo-20261125-c2437307 wo-20261125-dd0e65b9 wo-20261128-1c1513b9 wo-20261128-6f240816 wo-20261128-e38bfc52 -->
+<!-- work-orders:recorded wo-20261118-0b8ca881 wo-20261118-1fc04028 wo-20261118-2e0f38c0 wo-20261118-4b298de0 wo-20261119-5e1b10b4 wo-20261119-66421506 wo-20261119-740b54cc wo-20261119-805c13c7 wo-20261119-8f343aa5 wo-20261119-95086160 wo-20261119-db0e8b08 wo-20261120-0deeb8d6 wo-20261120-137423a8 wo-20261120-286d38b9 wo-20261120-2a0aeaa1 wo-20261120-35dea016 wo-20261120-37d32d2e wo-20261120-3dd823e3 wo-20261120-40b52cc7 wo-20261120-4d3f4f6e wo-20261120-5afd84bd wo-20261120-671bc754 wo-20261120-7552f300 wo-20261120-88dc5182 wo-20261120-91ac000a wo-20261120-94fc6df3 wo-20261120-9c377f35 wo-20261120-a2a261b5 wo-20261120-afeca958 wo-20261120-bb84dbb5 wo-20261120-c1a24f1c wo-20261120-e2b3c944 wo-20261120-e879f843 wo-20261120-ef91bd23 wo-20261120-f34ef6a6 wo-20261120-f788858f wo-20261121-40133c93 wo-20261121-411c8a3d wo-20261122-04ab39b5 wo-20261122-c4e7fcf1 wo-20261122-e88ed889 wo-20261125-6fdbd90f wo-20261125-744de24f wo-20261125-bc75443a wo-20261125-c2437307 wo-20261125-dd0e65b9 wo-20261128-1c1513b9 wo-20261128-6f240816 wo-20261128-e38bfc52 wo-20261129-ea7e919b -->
 <!-- work-orders:end -->
