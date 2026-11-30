@@ -2,12 +2,12 @@
 
 Status: infra
 Last Updated: 2026-11-30
-Last Recorded: wo-20261130-4283de36 — Mesh admission: enforce mode in promote()
+Last Recorded: wo-20261130-1cf9978b — Mesh admission shadow-mode checkup write-up
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-11-30T10:49:11.156Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-11-30T19:47:46.124Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
@@ -19,6 +19,7 @@ Nothing.
 
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
+| `wo-20261130-b0bcae8a` | ganglion | drafted | Greg did: Use claude doctor's new connectivity check to sort scheduled-job failures | 2026-11-30 |
 | `wo-20261128-99cfe956` | ganglion | blocked | Router/caveman evaluation: live re-run with web tools | 2026-11-28 |
 | `wo-20261128-15c6e3af` | ganglion | blocked | SafeWord discovery scan wakes Furnace before using it, and keeps it awake during the scan | 2026-11-28 |
 | `wo-20261128-df485d0d` | ganglion | blocked | Adopt skills pack + skill activation hook | 2026-11-28 |
@@ -39,6 +40,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-11-30 `wo-20261130-1cf9978b` **Mesh admission shadow-mode checkup write-up** (ganglion) — [duke-of-beans/ops-context#299](https://github.com/duke-of-beans/ops-context/pull/299) · merged, checks green
 - 2026-11-30 `wo-20261130-4283de36` **Mesh admission: enforce mode in promote()** (ganglion) — [duke-of-beans/greg-backend#81](https://github.com/duke-of-beans/greg-backend/pull/81) · merged, checks green, deployed
 - 2026-11-30 `wo-20261130-f274140e` **Make RTK and the skills pack actually fire on effectors** (ganglion) — [duke-of-beans/ganglion-private#194](https://github.com/duke-of-beans/ganglion-private/pull/194) · merged, checks green, deployed
 - 2026-11-29 `wo-20261129-ea7e919b` **G7 fleet worker may make venvs, pip install and manage files under D:\Datasets and D:\Projects** (ganglion) — [duke-of-beans/ganglion-private#193](https://github.com/duke-of-beans/ganglion-private/pull/193) · merged, checks green, deployed
@@ -88,7 +90,6 @@ None.
 - 2026-11-19 `wo-20261119-805c13c7` **Unplanned: OpenCode lane: never lose agent work** (ganglion) — [duke-of-beans/ganglion-private#126](https://github.com/duke-of-beans/ganglion-private/pull/126) · merged, checks green, deployed
 - 2026-11-19 `wo-20261118-2e0f38c0` **Extend command-policy preflight to claude -p and the cloud lane** (ganglion) — [duke-of-beans/ganglion-private#122](https://github.com/duke-of-beans/ganglion-private/pull/122) · merged, checks green, deployed
 - 2026-11-19 `wo-20261119-8f343aa5` **G7 KeepAwake task restarts itself; runner notes current** (ganglion) — [duke-of-beans/ganglion-private#124](https://github.com/duke-of-beans/ganglion-private/pull/124), [duke-of-beans/ops-context#191](https://github.com/duke-of-beans/ops-context/pull/191) · merged, checks green
-- 2026-11-19 `wo-20261119-db0e8b08` **Dispatches go through the router: pick lane and model per job, not a fixed default** (ganglion) — every child order is verified, recorded, cancelled or superseded
 
-<!-- work-orders:recorded wo-20261118-0b8ca881 wo-20261118-1fc04028 wo-20261118-2e0f38c0 wo-20261118-4b298de0 wo-20261119-66421506 wo-20261119-740b54cc wo-20261119-805c13c7 wo-20261119-8f343aa5 wo-20261119-db0e8b08 wo-20261120-0deeb8d6 wo-20261120-137423a8 wo-20261120-286d38b9 wo-20261120-2a0aeaa1 wo-20261120-35dea016 wo-20261120-37d32d2e wo-20261120-3dd823e3 wo-20261120-40b52cc7 wo-20261120-4d3f4f6e wo-20261120-5afd84bd wo-20261120-671bc754 wo-20261120-7552f300 wo-20261120-88dc5182 wo-20261120-91ac000a wo-20261120-94fc6df3 wo-20261120-9c377f35 wo-20261120-a2a261b5 wo-20261120-afeca958 wo-20261120-bb84dbb5 wo-20261120-c1a24f1c wo-20261120-e2b3c944 wo-20261120-e879f843 wo-20261120-ef91bd23 wo-20261120-f34ef6a6 wo-20261120-f788858f wo-20261121-40133c93 wo-20261121-411c8a3d wo-20261122-04ab39b5 wo-20261122-c4e7fcf1 wo-20261122-e88ed889 wo-20261125-6fdbd90f wo-20261125-744de24f wo-20261125-bc75443a wo-20261125-c2437307 wo-20261125-dd0e65b9 wo-20261128-1c1513b9 wo-20261128-6f240816 wo-20261128-e38bfc52 wo-20261129-ea7e919b wo-20261130-4283de36 wo-20261130-f274140e -->
+<!-- work-orders:recorded wo-20261118-0b8ca881 wo-20261118-1fc04028 wo-20261118-2e0f38c0 wo-20261118-4b298de0 wo-20261119-66421506 wo-20261119-740b54cc wo-20261119-805c13c7 wo-20261119-8f343aa5 wo-20261120-0deeb8d6 wo-20261120-137423a8 wo-20261120-286d38b9 wo-20261120-2a0aeaa1 wo-20261120-35dea016 wo-20261120-37d32d2e wo-20261120-3dd823e3 wo-20261120-40b52cc7 wo-20261120-4d3f4f6e wo-20261120-5afd84bd wo-20261120-671bc754 wo-20261120-7552f300 wo-20261120-88dc5182 wo-20261120-91ac000a wo-20261120-94fc6df3 wo-20261120-9c377f35 wo-20261120-a2a261b5 wo-20261120-afeca958 wo-20261120-bb84dbb5 wo-20261120-c1a24f1c wo-20261120-e2b3c944 wo-20261120-e879f843 wo-20261120-ef91bd23 wo-20261120-f34ef6a6 wo-20261120-f788858f wo-20261121-40133c93 wo-20261121-411c8a3d wo-20261122-04ab39b5 wo-20261122-c4e7fcf1 wo-20261122-e88ed889 wo-20261125-6fdbd90f wo-20261125-744de24f wo-20261125-bc75443a wo-20261125-c2437307 wo-20261125-dd0e65b9 wo-20261128-1c1513b9 wo-20261128-6f240816 wo-20261128-e38bfc52 wo-20261129-ea7e919b wo-20261130-1cf9978b wo-20261130-4283de36 wo-20261130-f274140e -->
 <!-- work-orders:end -->
