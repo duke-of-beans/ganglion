@@ -2,12 +2,12 @@
 
 Status: infra
 Last Updated: 2026-12-02
-Last Recorded: wo-20261202-83f40ced — G7 WSL repair stops before restart; fleet_dispatch multi-capability pin
+Last Recorded: wo-20261202-3b952420 — Fleet detects a dead Claude sign-in and recovers without anyone noticing it
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-02T02:31:49.911Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-02T21:24:33.286Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
@@ -19,6 +19,9 @@ Nothing.
 
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
+| `wo-20261202-3dc42b96` | ganglion | drafted | Console lane: record true spend, cache prompts, advisor on Claude lanes | 2026-12-02 |
+| `wo-20261202-adc55eb1` | ganglion | drafted | g7-wsl effector stuck on 2026-11-28 code: find why its git-plane update stopped | 2026-12-02 |
+| `wo-20261202-cd5f0b26` | ganglion | drafted | Prototype for a pitch: Pauses between Greg's model calls may be costing cache hits | 2026-12-02 |
 | `wo-20261201-6b15d56f` | ganglion | drafted | Fleet Console runs are not counted against the Console credit | 2026-12-01 |
 | `wo-20261201-bdab4c08` | ganglion | drafted | Fleet faults: Console lane fails on g7-wsl; harness committed straight to main | 2026-12-01 |
 | `wo-20261130-b0bcae8a` | ganglion | drafted | Greg did: Use claude doctor's new connectivity check to sort scheduled-job failures | 2026-11-30 |
@@ -41,8 +44,9 @@ None.
 
 ### Recently recorded (last 30 days)
 
-- 2026-12-02 `wo-20261202-3532f69a` **OpenCode lane: adb device access on non-Max lanes, Console key from SafeWord** (ganglion) — [duke-of-beans/ganglion-private#198](https://github.com/duke-of-beans/ganglion-private/pull/198), [duke-of-beans/Gregore-private#1338](https://github.com/duke-of-beans/Gregore-private/pull/1338) · merged, checks green, deployed
+- 2026-12-02 `wo-20261202-3b952420` **Fleet detects a dead Claude sign-in and recovers without anyone noticing it** (ganglion) — [duke-of-beans/ganglion-private#200](https://github.com/duke-of-beans/ganglion-private/pull/200), [duke-of-beans/ganglion-private#201](https://github.com/duke-of-beans/ganglion-private/pull/201) · merged, checks green, deployed
 - 2026-12-02 `wo-20261202-83f40ced` **G7 WSL repair stops before restart; fleet_dispatch multi-capability pin** (ganglion) — [duke-of-beans/ganglion-private#199](https://github.com/duke-of-beans/ganglion-private/pull/199), [duke-of-beans/Gregore-private#1339](https://github.com/duke-of-beans/Gregore-private/pull/1339) · merged, checks green, deployed
+- 2026-12-02 `wo-20261202-3532f69a` **OpenCode lane: adb device access on non-Max lanes, Console key from SafeWord** (ganglion) — [duke-of-beans/ganglion-private#198](https://github.com/duke-of-beans/ganglion-private/pull/198), [duke-of-beans/Gregore-private#1338](https://github.com/duke-of-beans/Gregore-private/pull/1338) · merged, checks green, deployed
 - 2026-12-01 `wo-20261201-16aa00aa` **Console-first model pin for fleet dispatch (opencode/anthropic-direct/...)** (ganglion) — [duke-of-beans/ganglion-private#196](https://github.com/duke-of-beans/ganglion-private/pull/196) · merged, checks green, deployed
 - 2026-12-01 `wo-20261201-a18e0f70` **Console credit first for all OpenCode work; Gateway becomes the fallback** (ganglion) — [duke-of-beans/ganglion-private#197](https://github.com/duke-of-beans/ganglion-private/pull/197) · merged, checks green, deployed
 - 2026-11-30 `wo-20261130-1cf9978b` **Mesh admission shadow-mode checkup write-up** (ganglion) — [duke-of-beans/ops-context#299](https://github.com/duke-of-beans/ops-context/pull/299) · merged, checks green
@@ -89,8 +93,6 @@ None.
 - 2026-11-20 `wo-20261120-94fc6df3` **Fleet default model: DeepSeek V4.1 Flash** (ganglion) — [duke-of-beans/ganglion-private#142](https://github.com/duke-of-beans/ganglion-private/pull/142), [duke-of-beans/ops-context#205](https://github.com/duke-of-beans/ops-context/pull/205) · merged, checks green
 - 2026-11-20 `wo-20261120-88dc5182` **Fleet model picks from public benchmarks + confirm run** (ganglion) — [duke-of-beans/ganglion-private#144](https://github.com/duke-of-beans/ganglion-private/pull/144), [duke-of-beans/ganglion-private#145](https://github.com/duke-of-beans/ganglion-private/pull/145) · merged, checks green, deployed
 - 2026-11-20 `wo-20261119-66421506` **Sentinel memory governor (dynamic, rank-based, like G7)** (ganglion) — [duke-of-beans/ganglion-private#141](https://github.com/duke-of-beans/ganglion-private/pull/141), [duke-of-beans/ops-context#199](https://github.com/duke-of-beans/ops-context/pull/199) · merged, checks green
-- 2026-11-19 `wo-20261119-740b54cc` **Unplanned: test: provision fail-closed spec allows the runner's failure screenshot** (ganglion) — [duke-of-beans/ganglion-private#133](https://github.com/duke-of-beans/ganglion-private/pull/133) · merged, checks green, deployed
-- 2026-11-19 `wo-20261118-1fc04028` **Sandbox security posture and command policy for every GANGLION lane (borrowed from YC QM)** (ganglion) — [duke-of-beans/ganglion-private#99](https://github.com/duke-of-beans/ganglion-private/pull/99) · every child order is verified, recorded, cancelled or superseded
 
-<!-- work-orders:recorded wo-20261118-1fc04028 wo-20261118-4b298de0 wo-20261119-66421506 wo-20261119-740b54cc wo-20261120-0deeb8d6 wo-20261120-137423a8 wo-20261120-286d38b9 wo-20261120-2a0aeaa1 wo-20261120-35dea016 wo-20261120-37d32d2e wo-20261120-3dd823e3 wo-20261120-40b52cc7 wo-20261120-4d3f4f6e wo-20261120-5afd84bd wo-20261120-671bc754 wo-20261120-7552f300 wo-20261120-88dc5182 wo-20261120-91ac000a wo-20261120-94fc6df3 wo-20261120-9c377f35 wo-20261120-a2a261b5 wo-20261120-afeca958 wo-20261120-bb84dbb5 wo-20261120-c1a24f1c wo-20261120-e2b3c944 wo-20261120-e879f843 wo-20261120-ef91bd23 wo-20261120-f34ef6a6 wo-20261120-f788858f wo-20261121-40133c93 wo-20261121-411c8a3d wo-20261122-04ab39b5 wo-20261122-c4e7fcf1 wo-20261122-e88ed889 wo-20261125-6fdbd90f wo-20261125-744de24f wo-20261125-bc75443a wo-20261125-c2437307 wo-20261125-dd0e65b9 wo-20261128-1c1513b9 wo-20261128-6f240816 wo-20261128-e38bfc52 wo-20261129-ea7e919b wo-20261130-1cf9978b wo-20261130-4283de36 wo-20261130-f274140e wo-20261201-16aa00aa wo-20261201-a18e0f70 wo-20261202-3532f69a wo-20261202-83f40ced -->
+<!-- work-orders:recorded wo-20261118-4b298de0 wo-20261119-66421506 wo-20261120-0deeb8d6 wo-20261120-137423a8 wo-20261120-286d38b9 wo-20261120-2a0aeaa1 wo-20261120-35dea016 wo-20261120-37d32d2e wo-20261120-3dd823e3 wo-20261120-40b52cc7 wo-20261120-4d3f4f6e wo-20261120-5afd84bd wo-20261120-671bc754 wo-20261120-7552f300 wo-20261120-88dc5182 wo-20261120-91ac000a wo-20261120-94fc6df3 wo-20261120-9c377f35 wo-20261120-a2a261b5 wo-20261120-afeca958 wo-20261120-bb84dbb5 wo-20261120-c1a24f1c wo-20261120-e2b3c944 wo-20261120-e879f843 wo-20261120-ef91bd23 wo-20261120-f34ef6a6 wo-20261120-f788858f wo-20261121-40133c93 wo-20261121-411c8a3d wo-20261122-04ab39b5 wo-20261122-c4e7fcf1 wo-20261122-e88ed889 wo-20261125-6fdbd90f wo-20261125-744de24f wo-20261125-bc75443a wo-20261125-c2437307 wo-20261125-dd0e65b9 wo-20261128-1c1513b9 wo-20261128-6f240816 wo-20261128-e38bfc52 wo-20261129-ea7e919b wo-20261130-1cf9978b wo-20261130-4283de36 wo-20261130-f274140e wo-20261201-16aa00aa wo-20261201-a18e0f70 wo-20261202-3532f69a wo-20261202-3b952420 wo-20261202-83f40ced -->
 <!-- work-orders:end -->
