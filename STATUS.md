@@ -2,12 +2,12 @@
 
 Status: infra
 Last Updated: 2026-12-03
-Last Recorded: wo-20261203-6f4d51a1 — G7 restarts a hung WSL by itself
+Last Recorded: wo-20261201-6b15d56f — Fleet Console runs are not counted against the Console credit
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-03T19:28:28.818Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-03T22:36:19.772Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
@@ -23,7 +23,6 @@ Nothing.
 | `wo-20261203-f81130c5` | ganglion | drafted | Close stale reconciler rescue PRs #176-178 on ganglion-private | 2026-12-03 |
 | `wo-20261202-adc55eb1` | ganglion | drafted | g7-wsl effector stuck on 2026-11-28 code: find why its git-plane update stopped | 2026-12-02 |
 | `wo-20261202-cd5f0b26` | ganglion | drafted | Prototype for a pitch: Pauses between Greg's model calls may be costing cache hits | 2026-12-02 |
-| `wo-20261201-6b15d56f` | ganglion | drafted | Fleet Console runs are not counted against the Console credit | 2026-12-01 |
 | `wo-20261201-bdab4c08` | ganglion | drafted | Fleet faults: Console lane fails on g7-wsl; harness committed straight to main | 2026-12-01 |
 | `wo-20261130-b0bcae8a` | ganglion | drafted | Greg did: Use claude doctor's new connectivity check to sort scheduled-job failures | 2026-11-30 |
 | `wo-20261128-99cfe956` | ganglion | blocked | Router/caveman evaluation: live re-run with web tools | 2026-11-28 |
@@ -45,6 +44,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-03 `wo-20261201-6b15d56f` **Fleet Console runs are not counted against the Console credit** (ganglion) — [duke-of-beans/ganglion-private#206](https://github.com/duke-of-beans/ganglion-private/pull/206) · merged, checks green, deployed
 - 2026-12-03 `wo-20261202-3dc42b96` **Console lane: record true spend, cache prompts, advisor on Claude lanes** (ganglion) — [duke-of-beans/ganglion-private#202](https://github.com/duke-of-beans/ganglion-private/pull/202), [duke-of-beans/ganglion-private#203](https://github.com/duke-of-beans/ganglion-private/pull/203) · merged, checks green, deployed
 - 2026-12-03 `wo-20261203-6f4d51a1` **G7 restarts a hung WSL by itself** (ganglion) — [duke-of-beans/ganglion-private#205](https://github.com/duke-of-beans/ganglion-private/pull/205) · merged, checks green, deployed
 - 2026-12-02 `wo-20261202-3b952420` **Fleet detects a dead Claude sign-in and recovers without anyone noticing it** (ganglion) — [duke-of-beans/ganglion-private#200](https://github.com/duke-of-beans/ganglion-private/pull/200), [duke-of-beans/ganglion-private#201](https://github.com/duke-of-beans/ganglion-private/pull/201) · merged, checks green, deployed
@@ -93,8 +93,6 @@ None.
 - 2026-11-20 `wo-20261120-0deeb8d6` **Sentinel GitHub runners: just-in-time, one per queued job** (ganglion) — [duke-of-beans/ganglion-private#149](https://github.com/duke-of-beans/ganglion-private/pull/149), [duke-of-beans/ganglion-private#152](https://github.com/duke-of-beans/ganglion-private/pull/152) · merged, checks green, deployed
 - 2026-11-20 `wo-20261120-5afd84bd` **Effector honours action_params.land = hold (review before landing)** (ganglion) — [duke-of-beans/ganglion-private#147](https://github.com/duke-of-beans/ganglion-private/pull/147) · merged, checks green, deployed
 - 2026-11-20 `wo-20261120-c1a24f1c` **Router auto-continues stopped fleet jobs from their PARTIAL branch** (ganglion) — [duke-of-beans/greg-backend#65](https://github.com/duke-of-beans/greg-backend/pull/65) · merged, checks green, deployed
-- 2026-11-20 `wo-20261120-94fc6df3` **Fleet default model: DeepSeek V4.1 Flash** (ganglion) — [duke-of-beans/ganglion-private#142](https://github.com/duke-of-beans/ganglion-private/pull/142), [duke-of-beans/ops-context#205](https://github.com/duke-of-beans/ops-context/pull/205) · merged, checks green
-- 2026-11-20 `wo-20261120-88dc5182` **Fleet model picks from public benchmarks + confirm run** (ganglion) — [duke-of-beans/ganglion-private#144](https://github.com/duke-of-beans/ganglion-private/pull/144), [duke-of-beans/ganglion-private#145](https://github.com/duke-of-beans/ganglion-private/pull/145) · merged, checks green, deployed
 
-<!-- work-orders:recorded wo-20261118-4b298de0 wo-20261120-0deeb8d6 wo-20261120-137423a8 wo-20261120-286d38b9 wo-20261120-2a0aeaa1 wo-20261120-35dea016 wo-20261120-37d32d2e wo-20261120-3dd823e3 wo-20261120-40b52cc7 wo-20261120-4d3f4f6e wo-20261120-5afd84bd wo-20261120-671bc754 wo-20261120-7552f300 wo-20261120-88dc5182 wo-20261120-91ac000a wo-20261120-94fc6df3 wo-20261120-9c377f35 wo-20261120-a2a261b5 wo-20261120-afeca958 wo-20261120-bb84dbb5 wo-20261120-c1a24f1c wo-20261120-e2b3c944 wo-20261120-e879f843 wo-20261120-ef91bd23 wo-20261120-f34ef6a6 wo-20261120-f788858f wo-20261121-40133c93 wo-20261121-411c8a3d wo-20261122-04ab39b5 wo-20261122-c4e7fcf1 wo-20261122-e88ed889 wo-20261125-6fdbd90f wo-20261125-744de24f wo-20261125-bc75443a wo-20261125-c2437307 wo-20261125-dd0e65b9 wo-20261128-1c1513b9 wo-20261128-6f240816 wo-20261128-e38bfc52 wo-20261129-ea7e919b wo-20261130-1cf9978b wo-20261130-4283de36 wo-20261130-f274140e wo-20261201-16aa00aa wo-20261201-a18e0f70 wo-20261202-3532f69a wo-20261202-3b952420 wo-20261202-3dc42b96 wo-20261202-83f40ced wo-20261203-6f4d51a1 -->
+<!-- work-orders:recorded wo-20261118-4b298de0 wo-20261120-0deeb8d6 wo-20261120-137423a8 wo-20261120-286d38b9 wo-20261120-2a0aeaa1 wo-20261120-35dea016 wo-20261120-37d32d2e wo-20261120-3dd823e3 wo-20261120-40b52cc7 wo-20261120-4d3f4f6e wo-20261120-5afd84bd wo-20261120-671bc754 wo-20261120-7552f300 wo-20261120-91ac000a wo-20261120-9c377f35 wo-20261120-a2a261b5 wo-20261120-afeca958 wo-20261120-bb84dbb5 wo-20261120-c1a24f1c wo-20261120-e2b3c944 wo-20261120-e879f843 wo-20261120-ef91bd23 wo-20261120-f34ef6a6 wo-20261120-f788858f wo-20261121-40133c93 wo-20261121-411c8a3d wo-20261122-04ab39b5 wo-20261122-c4e7fcf1 wo-20261122-e88ed889 wo-20261125-6fdbd90f wo-20261125-744de24f wo-20261125-bc75443a wo-20261125-c2437307 wo-20261125-dd0e65b9 wo-20261128-1c1513b9 wo-20261128-6f240816 wo-20261128-e38bfc52 wo-20261129-ea7e919b wo-20261130-1cf9978b wo-20261130-4283de36 wo-20261130-f274140e wo-20261201-16aa00aa wo-20261201-6b15d56f wo-20261201-a18e0f70 wo-20261202-3532f69a wo-20261202-3b952420 wo-20261202-3dc42b96 wo-20261202-83f40ced wo-20261203-6f4d51a1 -->
 <!-- work-orders:end -->
