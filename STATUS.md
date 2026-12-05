@@ -2,17 +2,18 @@
 
 Status: infra
 Last Updated: 2026-12-05
-Last Recorded: wo-20261205-9eebd674 — Fleet incident: run-loop (70e84371b733fe7faba7b7de0e0697c2)
+Last Recorded: wo-20261205-2b70a8bf — Live runs item A: Agent SDK live lane (claude-live.ts)
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-05T13:24:13.958Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-05T13:36:30.339Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
 ### Waiting on David
 
+- `wo-20261205-9ed9232e` **Fleet incident: run-loop (e3a8cc15ba52ee552f1b6f31a5fe0687)** (ganglion) — kicked up: "4 runs of the same task in 6 h (latest auto-20261205-4ee5841b): something keeps re-sending it Raised by the fleet watchdog at 2026-12-05T12:28:00.313184+00:00 …"
 - `wo-20261205-a5607a07` **g7-wsl failed runs: single effector instance, retry source, DB record** (ganglion) — kicked up: "duke-of-beans/ganglion-private#216 clean-context review asks for changes: PR does not include db/2026-12-05_fleet_self_repair.sql or portfolio.fleet_autoretry/…"
 - `wo-20261205-e4ca7e4d` **Drains can't deadlock: count only running work, register the real status** (ganglion) — kicked up: "appetite:wo-20261205-e4ca7e4d"
 
@@ -20,7 +21,6 @@ _Generated 2026-12-05T13:24:13.958Z from the work-order store. Done means verifi
 
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
-| `wo-20261205-2b70a8bf` | ganglion | dispatched | Live runs item A: Agent SDK live lane (claude-live.ts) | 2026-12-05 |
 | `wo-20261205-869e1f34` | ganglion | drafted | Live runs C: save points per turn and rewind | 2026-12-05 |
 | `wo-20261205-dce2de94` | ganglion | blocked | Failure bursts reach David at once, not after an hour | 2026-12-05 |
 | `wo-20261204-1eab0385` | ganglion | drafted | Greg did: Use the SDK's new 'unfinished at resume' signal to sort crashed jobs | 2026-12-04 |
@@ -62,6 +62,7 @@ None.
 - 2026-12-05 `wo-20261204-78d22079` **Fleet incident: unverified-burst** (ganglion) — observe
 - 2026-12-05 `wo-20261204-f2ac7b9c` **Router wakes Furnace through Sentinel (Railway can't send Wake-on-LAN)** (ganglion) — [duke-of-beans/greg-backend#85](https://github.com/duke-of-beans/greg-backend/pull/85) · merged, checks green, deployed
 - 2026-12-05 `wo-20261205-0d8ebc49` **Router: rows leave "no machine yet" — projection stops pace, not halt** (ganglion) — [duke-of-beans/greg-backend#88](https://github.com/duke-of-beans/greg-backend/pull/88) · merged, checks green, deployed
+- 2026-12-05 `wo-20261205-2b70a8bf` **Live runs item A: Agent SDK live lane (claude-live.ts)** (ganglion) — [duke-of-beans/ganglion-private#219](https://github.com/duke-of-beans/ganglion-private/pull/219) · merged, checks green, deployed
 - 2026-12-05 `wo-20261205-4108694f` **Effector slots keep a memory reserve so a machine can't fill up and lock** (ganglion) — [duke-of-beans/ganglion-private#210](https://github.com/duke-of-beans/ganglion-private/pull/210) · merged, checks green, deployed
 - 2026-12-05 `wo-20261205-42a0b6dd` **Live runs B: durable run log and inbox, resume after restart** (ganglion) — [duke-of-beans/ganglion-private#218](https://github.com/duke-of-beans/ganglion-private/pull/218) · merged, checks green, deployed
 - 2026-12-05 `wo-20261205-4f174814` **Live runs D: red checks wake the run that wrote the PR** (ganglion) — [duke-of-beans/Gregore-private#1402](https://github.com/duke-of-beans/Gregore-private/pull/1402) · merged, checks green, deployed
@@ -94,5 +95,5 @@ None.
 - 2026-11-22 `wo-20261118-4b298de0` **git-credential-cortex rejects git-plane tokens that contain a dot** (ganglion) — [duke-of-beans/Gregore-private#1020](https://github.com/duke-of-beans/Gregore-private/pull/1020) · merged, checks green
 - 2026-11-22 `wo-20261122-04ab39b5` **Self-ship retries a busy git plane instead of stranding pushed branches** (ganglion) — [duke-of-beans/ganglion-private#172](https://github.com/duke-of-beans/ganglion-private/pull/172), [duke-of-beans/ganglion-private#173](https://github.com/duke-of-beans/ganglion-private/pull/173) · merged, checks green, deployed
 
-<!-- work-orders:recorded wo-20261118-4b298de0 wo-20261120-37d32d2e wo-20261122-04ab39b5 wo-20261125-6fdbd90f wo-20261125-744de24f wo-20261125-bc75443a wo-20261125-c2437307 wo-20261125-dd0e65b9 wo-20261128-1c1513b9 wo-20261128-6f240816 wo-20261128-e38bfc52 wo-20261129-ea7e919b wo-20261130-1cf9978b wo-20261130-4283de36 wo-20261130-f274140e wo-20261201-16aa00aa wo-20261201-6b15d56f wo-20261201-a18e0f70 wo-20261202-3532f69a wo-20261202-3b952420 wo-20261202-3dc42b96 wo-20261202-83f40ced wo-20261203-6f4d51a1 wo-20261204-1067eec6 wo-20261204-418b3da7 wo-20261204-51ff5375 wo-20261204-78d22079 wo-20261204-f2ac7b9c wo-20261205-0d8ebc49 wo-20261205-4108694f wo-20261205-42a0b6dd wo-20261205-4f174814 wo-20261205-5af84586 wo-20261205-6076edeb wo-20261205-6359de65 wo-20261205-7f6fd0e0 wo-20261205-89cd217f wo-20261205-9eebd674 wo-20261205-a51e1fd2 wo-20261205-e9127ce9 -->
+<!-- work-orders:recorded wo-20261118-4b298de0 wo-20261120-37d32d2e wo-20261122-04ab39b5 wo-20261125-6fdbd90f wo-20261125-744de24f wo-20261125-bc75443a wo-20261125-c2437307 wo-20261125-dd0e65b9 wo-20261128-1c1513b9 wo-20261128-6f240816 wo-20261128-e38bfc52 wo-20261129-ea7e919b wo-20261130-1cf9978b wo-20261130-4283de36 wo-20261130-f274140e wo-20261201-16aa00aa wo-20261201-6b15d56f wo-20261201-a18e0f70 wo-20261202-3532f69a wo-20261202-3b952420 wo-20261202-3dc42b96 wo-20261202-83f40ced wo-20261203-6f4d51a1 wo-20261204-1067eec6 wo-20261204-418b3da7 wo-20261204-51ff5375 wo-20261204-78d22079 wo-20261204-f2ac7b9c wo-20261205-0d8ebc49 wo-20261205-2b70a8bf wo-20261205-4108694f wo-20261205-42a0b6dd wo-20261205-4f174814 wo-20261205-5af84586 wo-20261205-6076edeb wo-20261205-6359de65 wo-20261205-7f6fd0e0 wo-20261205-89cd217f wo-20261205-9eebd674 wo-20261205-a51e1fd2 wo-20261205-e9127ce9 -->
 <!-- work-orders:end -->
