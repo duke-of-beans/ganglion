@@ -2,27 +2,25 @@
 
 Status: infra
 Last Updated: 2026-12-05
-Last Recorded: wo-20261205-6359de65 — Live runs A: Claude lane on the Agent SDK (steer, questions, usage-limit hold)
+Last Recorded: wo-20261205-4f174814 — Live runs D: red checks wake the run that wrote the PR
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-05T09:32:01.149Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-05T11:32:03.728Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
 ### Waiting on David
 
-Nothing.
+- `wo-20261205-a5607a07` **g7-wsl failed runs: single effector instance, retry source, DB record** (ganglion) — kicked up: "duke-of-beans/ganglion-private#216 clean-context review asks for changes: PR does not include db/2026-12-05_fleet_self_repair.sql or portfolio.fleet_autoretry/…"
+- `wo-20261205-e4ca7e4d` **Drains can't deadlock: count only running work, register the real status** (ganglion) — kicked up: "appetite:wo-20261205-e4ca7e4d"
 
 ### In flight
 
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
-| `wo-20261205-4f174814` | ganglion | blocked | Live runs D: red checks wake the run that wrote the PR | 2026-12-05 |
-| `wo-20261205-e4ca7e4d` | ganglion | dispatched | Drains can't deadlock: count only running work, register the real status | 2026-12-05 |
 | `wo-20261205-869e1f34` | ganglion | drafted | Live runs C: save points per turn and rewind | 2026-12-05 |
-| `wo-20261205-42a0b6dd` | ganglion | drafted | Live runs B: durable run log and inbox, resume after restart | 2026-12-05 |
 | `wo-20261205-dce2de94` | ganglion | blocked | Failure bursts reach David at once, not after an hour | 2026-12-05 |
 | `wo-20261204-1eab0385` | ganglion | drafted | Greg did: Use the SDK's new 'unfinished at resume' signal to sort crashed jobs | 2026-12-04 |
 | `wo-20261204-66ac6897` | ganglion | drafted | Greg gets it himself: GPU model and free VRAM or RAM on each fleet machine | 2026-12-04 |
@@ -64,6 +62,8 @@ None.
 - 2026-12-05 `wo-20261204-f2ac7b9c` **Router wakes Furnace through Sentinel (Railway can't send Wake-on-LAN)** (ganglion) — [duke-of-beans/greg-backend#85](https://github.com/duke-of-beans/greg-backend/pull/85) · merged, checks green, deployed
 - 2026-12-05 `wo-20261205-0d8ebc49` **Router: rows leave "no machine yet" — projection stops pace, not halt** (ganglion) — [duke-of-beans/greg-backend#88](https://github.com/duke-of-beans/greg-backend/pull/88) · merged, checks green, deployed
 - 2026-12-05 `wo-20261205-4108694f` **Effector slots keep a memory reserve so a machine can't fill up and lock** (ganglion) — [duke-of-beans/ganglion-private#210](https://github.com/duke-of-beans/ganglion-private/pull/210) · merged, checks green, deployed
+- 2026-12-05 `wo-20261205-42a0b6dd` **Live runs B: durable run log and inbox, resume after restart** (ganglion) — [duke-of-beans/ganglion-private#218](https://github.com/duke-of-beans/ganglion-private/pull/218) · merged, checks green, deployed
+- 2026-12-05 `wo-20261205-4f174814` **Live runs D: red checks wake the run that wrote the PR** (ganglion) — [duke-of-beans/Gregore-private#1402](https://github.com/duke-of-beans/Gregore-private/pull/1402) · merged, checks green, deployed
 - 2026-12-05 `wo-20261205-5af84586` **Unplanned: Claude lane: no background shells in claude -p runs** (ganglion) — [duke-of-beans/ganglion-private#212](https://github.com/duke-of-beans/ganglion-private/pull/212) · merged, checks green, deployed
 - 2026-12-05 `wo-20261205-6076edeb` **CORTEX fleet-wake job: Sentinel sends Wake-on-LAN the router asks for** (ganglion) — [duke-of-beans/Gregore-private#1400](https://github.com/duke-of-beans/Gregore-private/pull/1400) · merged, checks green, deployed
 - 2026-12-05 `wo-20261205-6359de65` **Live runs A: Claude lane on the Agent SDK (steer, questions, usage-limit hold)** (ganglion) — [duke-of-beans/ganglion-private#213](https://github.com/duke-of-beans/ganglion-private/pull/213) · merged, checks green, deployed
@@ -91,9 +91,6 @@ None.
 - 2026-11-25 `wo-20261120-37d32d2e` **Fleet default: DeepSeek V4.1 Flash 1017 from confirm run** (ganglion) — [duke-of-beans/ganglion-private#146](https://github.com/duke-of-beans/ganglion-private/pull/146), [duke-of-beans/ops-context#208](https://github.com/duke-of-beans/ops-context/pull/208) · merged, checks green
 - 2026-11-22 `wo-20261118-4b298de0` **git-credential-cortex rejects git-plane tokens that contain a dot** (ganglion) — [duke-of-beans/Gregore-private#1020](https://github.com/duke-of-beans/Gregore-private/pull/1020) · merged, checks green
 - 2026-11-22 `wo-20261122-04ab39b5` **Self-ship retries a busy git plane instead of stranding pushed branches** (ganglion) — [duke-of-beans/ganglion-private#172](https://github.com/duke-of-beans/ganglion-private/pull/172), [duke-of-beans/ganglion-private#173](https://github.com/duke-of-beans/ganglion-private/pull/173) · merged, checks green, deployed
-- 2026-11-22 `wo-20261122-e88ed889` **AI Gateway: watch and alert on the real credit balance, not the spending cap** (ganglion) — [duke-of-beans/ganglion-private#171](https://github.com/duke-of-beans/ganglion-private/pull/171), [duke-of-beans/ops-context#237](https://github.com/duke-of-beans/ops-context/pull/237) · merged, checks green
-- 2026-11-22 `wo-20261122-c4e7fcf1` **Mesh admission engine: wire it in log-only mode for a week** (ganglion) — [duke-of-beans/greg-backend#74](https://github.com/duke-of-beans/greg-backend/pull/74) · merged, checks green, deployed
-- 2026-11-22 `wo-20261120-7552f300` **Deterministic+agent clean-context reviewer (OpenCodeReview pattern)** (ganglion) — [duke-of-beans/ganglion-private#160](https://github.com/duke-of-beans/ganglion-private/pull/160), [duke-of-beans/ganglion-private#165](https://github.com/duke-of-beans/ganglion-private/pull/165), [duke-of-beans/ganglion-private#170](https://github.com/duke-of-beans/ganglion-private/pull/170) · merged, checks green, deployed
 
-<!-- work-orders:recorded wo-20261118-4b298de0 wo-20261120-37d32d2e wo-20261120-7552f300 wo-20261122-04ab39b5 wo-20261122-c4e7fcf1 wo-20261122-e88ed889 wo-20261125-6fdbd90f wo-20261125-744de24f wo-20261125-bc75443a wo-20261125-c2437307 wo-20261125-dd0e65b9 wo-20261128-1c1513b9 wo-20261128-6f240816 wo-20261128-e38bfc52 wo-20261129-ea7e919b wo-20261130-1cf9978b wo-20261130-4283de36 wo-20261130-f274140e wo-20261201-16aa00aa wo-20261201-6b15d56f wo-20261201-a18e0f70 wo-20261202-3532f69a wo-20261202-3b952420 wo-20261202-3dc42b96 wo-20261202-83f40ced wo-20261203-6f4d51a1 wo-20261204-1067eec6 wo-20261204-418b3da7 wo-20261204-51ff5375 wo-20261204-78d22079 wo-20261204-f2ac7b9c wo-20261205-0d8ebc49 wo-20261205-4108694f wo-20261205-5af84586 wo-20261205-6076edeb wo-20261205-6359de65 wo-20261205-7f6fd0e0 wo-20261205-89cd217f wo-20261205-a51e1fd2 wo-20261205-e9127ce9 -->
+<!-- work-orders:recorded wo-20261118-4b298de0 wo-20261120-37d32d2e wo-20261122-04ab39b5 wo-20261125-6fdbd90f wo-20261125-744de24f wo-20261125-bc75443a wo-20261125-c2437307 wo-20261125-dd0e65b9 wo-20261128-1c1513b9 wo-20261128-6f240816 wo-20261128-e38bfc52 wo-20261129-ea7e919b wo-20261130-1cf9978b wo-20261130-4283de36 wo-20261130-f274140e wo-20261201-16aa00aa wo-20261201-6b15d56f wo-20261201-a18e0f70 wo-20261202-3532f69a wo-20261202-3b952420 wo-20261202-3dc42b96 wo-20261202-83f40ced wo-20261203-6f4d51a1 wo-20261204-1067eec6 wo-20261204-418b3da7 wo-20261204-51ff5375 wo-20261204-78d22079 wo-20261204-f2ac7b9c wo-20261205-0d8ebc49 wo-20261205-4108694f wo-20261205-42a0b6dd wo-20261205-4f174814 wo-20261205-5af84586 wo-20261205-6076edeb wo-20261205-6359de65 wo-20261205-7f6fd0e0 wo-20261205-89cd217f wo-20261205-a51e1fd2 wo-20261205-e9127ce9 -->
 <!-- work-orders:end -->
