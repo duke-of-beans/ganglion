@@ -1,13 +1,13 @@
 # GANGLION — STATUS
 
 Status: infra
-Last Updated: 2026-12-04
-Last Recorded: wo-20261204-f2ac7b9c — Router wakes Furnace through Sentinel (Railway can't send Wake-on-LAN)
+Last Updated: 2026-12-05
+Last Recorded: wo-20261204-78d22079 — Fleet incident: unverified-burst
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-04T20:30:02.413Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-05T03:32:32.444Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
@@ -19,6 +19,7 @@ Nothing.
 
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
+| `wo-20261204-1eab0385` | ganglion | drafted | Greg did: Use the SDK's new 'unfinished at resume' signal to sort crashed jobs | 2026-12-04 |
 | `wo-20261204-66ac6897` | ganglion | drafted | Greg gets it himself: GPU model and free VRAM or RAM on each fleet machine | 2026-12-04 |
 | `wo-20261204-e600a70f` | ganglion | drafted | Prototype for a pitch: New Claude startup failure: unanswered Consumer Terms can silently kill jobs | 2026-12-04 |
 | `wo-20261204-b98eb1be` | ganglion | drafted | Greg gets it himself: Claude Code versions on each fleet machine and each scheduled job | 2026-12-04 |
@@ -48,13 +49,14 @@ None.
 
 ### Recently recorded (last 30 days)
 
-- 2026-12-04 `wo-20261201-6b15d56f` **Fleet Console runs are not counted against the Console credit** (ganglion) — [duke-of-beans/ganglion-private#206](https://github.com/duke-of-beans/ganglion-private/pull/206) · merged, checks green, deployed
-- 2026-12-04 `wo-20261202-3dc42b96` **Console lane: record true spend, cache prompts, advisor on Claude lanes** (ganglion) — [duke-of-beans/ganglion-private#202](https://github.com/duke-of-beans/ganglion-private/pull/202), [duke-of-beans/ganglion-private#203](https://github.com/duke-of-beans/ganglion-private/pull/203) · merged, checks green, deployed
-- 2026-12-04 `wo-20261203-6f4d51a1` **G7 restarts a hung WSL by itself** (ganglion) — [duke-of-beans/ganglion-private#205](https://github.com/duke-of-beans/ganglion-private/pull/205) · merged, checks green, deployed
-- 2026-12-04 `wo-20261204-1067eec6` **Fleet incident: pending-stuck** (ganglion) — observe
-- 2026-12-04 `wo-20261204-418b3da7` **Router: one bandwidth budget per machine, specialised lanes kept open** (ganglion) — [duke-of-beans/greg-backend#86](https://github.com/duke-of-beans/greg-backend/pull/86) · merged, checks green, deployed
-- 2026-12-04 `wo-20261204-51ff5375` **More lanes per machine, governed live by CPU and memory headroom** (ganglion) — [duke-of-beans/ganglion-private#207](https://github.com/duke-of-beans/ganglion-private/pull/207) · merged, checks green, deployed
-- 2026-12-04 `wo-20261204-f2ac7b9c` **Router wakes Furnace through Sentinel (Railway can't send Wake-on-LAN)** (ganglion) — [duke-of-beans/greg-backend#85](https://github.com/duke-of-beans/greg-backend/pull/85) · merged, checks green, deployed
+- 2026-12-05 `wo-20261201-6b15d56f` **Fleet Console runs are not counted against the Console credit** (ganglion) — [duke-of-beans/ganglion-private#206](https://github.com/duke-of-beans/ganglion-private/pull/206) · merged, checks green, deployed
+- 2026-12-05 `wo-20261202-3dc42b96` **Console lane: record true spend, cache prompts, advisor on Claude lanes** (ganglion) — [duke-of-beans/ganglion-private#202](https://github.com/duke-of-beans/ganglion-private/pull/202), [duke-of-beans/ganglion-private#203](https://github.com/duke-of-beans/ganglion-private/pull/203) · merged, checks green, deployed
+- 2026-12-05 `wo-20261203-6f4d51a1` **G7 restarts a hung WSL by itself** (ganglion) — [duke-of-beans/ganglion-private#205](https://github.com/duke-of-beans/ganglion-private/pull/205) · merged, checks green, deployed
+- 2026-12-05 `wo-20261204-1067eec6` **Fleet incident: pending-stuck** (ganglion) — observe
+- 2026-12-05 `wo-20261204-418b3da7` **Router: one bandwidth budget per machine, specialised lanes kept open** (ganglion) — [duke-of-beans/greg-backend#86](https://github.com/duke-of-beans/greg-backend/pull/86) · merged, checks green, deployed
+- 2026-12-05 `wo-20261204-51ff5375` **More lanes per machine, governed live by CPU and memory headroom** (ganglion) — [duke-of-beans/ganglion-private#207](https://github.com/duke-of-beans/ganglion-private/pull/207) · merged, checks green, deployed
+- 2026-12-05 `wo-20261204-78d22079` **Fleet incident: unverified-burst** (ganglion) — observe
+- 2026-12-05 `wo-20261204-f2ac7b9c` **Router wakes Furnace through Sentinel (Railway can't send Wake-on-LAN)** (ganglion) — [duke-of-beans/greg-backend#85](https://github.com/duke-of-beans/greg-backend/pull/85) · merged, checks green, deployed
 - 2026-12-02 `wo-20261202-3b952420` **Fleet detects a dead Claude sign-in and recovers without anyone noticing it** (ganglion) — [duke-of-beans/ganglion-private#200](https://github.com/duke-of-beans/ganglion-private/pull/200), [duke-of-beans/ganglion-private#201](https://github.com/duke-of-beans/ganglion-private/pull/201) · merged, checks green, deployed
 - 2026-12-02 `wo-20261202-83f40ced` **G7 WSL repair stops before restart; fleet_dispatch multi-capability pin** (ganglion) — [duke-of-beans/ganglion-private#199](https://github.com/duke-of-beans/ganglion-private/pull/199), [duke-of-beans/Gregore-private#1339](https://github.com/duke-of-beans/Gregore-private/pull/1339) · merged, checks green, deployed
 - 2026-12-02 `wo-20261202-3532f69a` **OpenCode lane: adb device access on non-Max lanes, Console key from SafeWord** (ganglion) — [duke-of-beans/ganglion-private#198](https://github.com/duke-of-beans/ganglion-private/pull/198), [duke-of-beans/Gregore-private#1338](https://github.com/duke-of-beans/Gregore-private/pull/1338) · merged, checks green, deployed
@@ -82,7 +84,6 @@ None.
 - 2026-11-22 `wo-20261120-3dd823e3` **Budgets hold back runaway automation, not David's own work** (ganglion) — [duke-of-beans/greg-backend#72](https://github.com/duke-of-beans/greg-backend/pull/72), [duke-of-beans/ganglion-private#168](https://github.com/duke-of-beans/ganglion-private/pull/168), [duke-of-beans/ops-context#221](https://github.com/duke-of-beans/ops-context/pull/221) · merged, checks green
 - 2026-11-22 `wo-20261120-91ac000a` **Privacy by lane: regular fleet runs drop zero-retention** (ganglion) — [duke-of-beans/ganglion-private#143](https://github.com/duke-of-beans/ganglion-private/pull/143), [duke-of-beans/ops-context#206](https://github.com/duke-of-beans/ops-context/pull/206) · merged, checks green
 - 2026-11-21 `wo-20261121-40133c93` **Yokoten: ambiguous spec fix from gregore** (ganglion) — [duke-of-beans/ganglion#61](https://github.com/duke-of-beans/ganglion/pull/61) · merged, checks green
-- 2026-11-21 `wo-20261121-411c8a3d` **Record: Claude MAX stays, upgrade at first compound TEA client** (ganglion) — [duke-of-beans/ops-context#228](https://github.com/duke-of-beans/ops-context/pull/228) · merged, checks green
 
-<!-- work-orders:recorded wo-20261118-4b298de0 wo-20261120-137423a8 wo-20261120-37d32d2e wo-20261120-3dd823e3 wo-20261120-7552f300 wo-20261120-91ac000a wo-20261121-40133c93 wo-20261121-411c8a3d wo-20261122-04ab39b5 wo-20261122-c4e7fcf1 wo-20261122-e88ed889 wo-20261125-6fdbd90f wo-20261125-744de24f wo-20261125-bc75443a wo-20261125-c2437307 wo-20261125-dd0e65b9 wo-20261128-1c1513b9 wo-20261128-6f240816 wo-20261128-e38bfc52 wo-20261129-ea7e919b wo-20261130-1cf9978b wo-20261130-4283de36 wo-20261130-f274140e wo-20261201-16aa00aa wo-20261201-6b15d56f wo-20261201-a18e0f70 wo-20261202-3532f69a wo-20261202-3b952420 wo-20261202-3dc42b96 wo-20261202-83f40ced wo-20261203-6f4d51a1 wo-20261204-1067eec6 wo-20261204-418b3da7 wo-20261204-51ff5375 wo-20261204-f2ac7b9c -->
+<!-- work-orders:recorded wo-20261118-4b298de0 wo-20261120-137423a8 wo-20261120-37d32d2e wo-20261120-3dd823e3 wo-20261120-7552f300 wo-20261120-91ac000a wo-20261121-40133c93 wo-20261122-04ab39b5 wo-20261122-c4e7fcf1 wo-20261122-e88ed889 wo-20261125-6fdbd90f wo-20261125-744de24f wo-20261125-bc75443a wo-20261125-c2437307 wo-20261125-dd0e65b9 wo-20261128-1c1513b9 wo-20261128-6f240816 wo-20261128-e38bfc52 wo-20261129-ea7e919b wo-20261130-1cf9978b wo-20261130-4283de36 wo-20261130-f274140e wo-20261201-16aa00aa wo-20261201-6b15d56f wo-20261201-a18e0f70 wo-20261202-3532f69a wo-20261202-3b952420 wo-20261202-3dc42b96 wo-20261202-83f40ced wo-20261203-6f4d51a1 wo-20261204-1067eec6 wo-20261204-418b3da7 wo-20261204-51ff5375 wo-20261204-78d22079 wo-20261204-f2ac7b9c -->
 <!-- work-orders:end -->
