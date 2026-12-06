@@ -2,12 +2,12 @@
 
 Status: infra
 Last Updated: 2026-12-06
-Last Recorded: wo-20261205-81ac9011 — Live runs: wire runClaudeLive into dispatch-listener behind GANGLION_LIVE_RUNS=1
+Last Recorded: wo-20261206-b9176493 — Live runs: harden lane (errors fail the run, not the effector; questions actually asked)
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-06T00:24:49.794Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-06T01:35:46.565Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
@@ -15,12 +15,12 @@ _Generated 2026-12-06T00:24:49.794Z from the work-order store. Done means verifi
 
 - `wo-20261205-cfa48faf` **AI Gateway credit is empty (empty)** (ganglion) — kicked up: "AI Gateway credit is down to $0.92: OpenCode runs will fail until it is topped up Raised by the fleet watchdog at 2026-12-05T21:46:00.143235+00:00 (incident ga…"
 - `wo-20261205-e4ca7e4d` **Drains can't deadlock: count only running work, register the real status** (ganglion) — kicked up: "appetite:wo-20261205-e4ca7e4d"
+- `wo-20261206-feadc20f` **Fleet incident: run-loop (19fcc3a9440b02c6fa0c22c95da0499c)** (ganglion) — kicked up: "4 runs of the same task in 6 h (latest claude-1796516336322-rf0nbw): something keeps re-sending it Raised by the fleet watchdog at 2026-12-06T00:20:00.119598+0…"
 
 ### In flight
 
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
-| `wo-20261206-b9176493` | ganglion | drafted | Live runs: harden lane (errors fail the run, not the effector; questions actually asked) | 2026-12-06 |
 | `wo-20261206-7ead9097` | ganglion | drafted | Live runs: live test (steer, answer, rewind) on Sentinel | 2026-12-06 |
 | `wo-20261205-dce2de94` | ganglion | blocked | Failure bursts reach David at once, not after an hour | 2026-12-05 |
 | `wo-20261204-1eab0385` | ganglion | drafted | Greg did: Use the SDK's new 'unfinished at resume' signal to sort crashed jobs | 2026-12-04 |
@@ -82,6 +82,7 @@ None.
 - 2026-12-06 `wo-20261205-a5607a07` **g7-wsl failed runs: single effector instance, retry source, DB record** (ganglion) — [duke-of-beans/ganglion-private#217](https://github.com/duke-of-beans/ganglion-private/pull/217), [duke-of-beans/ganglion-private#216](https://github.com/duke-of-beans/ganglion-private/pull/216), [duke-of-beans/ganglion-private#220](https://github.com/duke-of-beans/ganglion-private/pull/220), [duke-of-beans/ganglion-private#223](https://github.com/duke-of-beans/ganglion-private/pull/223) · merged, checks green, deployed
 - 2026-12-06 `wo-20261205-e9127ce9` **Fleet machines repair themselves: quarantine, restart, retry elsewhere** (ganglion) — [duke-of-beans/greg-backend#89](https://github.com/duke-of-beans/greg-backend/pull/89), [duke-of-beans/ganglion-private#209](https://github.com/duke-of-beans/ganglion-private/pull/209), [duke-of-beans/ops-context#364](https://github.com/duke-of-beans/ops-context/pull/364) · merged, checks green
 - 2026-12-06 `wo-20261205-f84f714e` **Router orders work: infra ≈/> revenue > tools > everything else** (ganglion) — [duke-of-beans/greg-backend#91](https://github.com/duke-of-beans/greg-backend/pull/91), [duke-of-beans/ops-context#372](https://github.com/duke-of-beans/ops-context/pull/372) · merged, checks green
+- 2026-12-06 `wo-20261206-b9176493` **Live runs: harden lane (errors fail the run, not the effector; questions actually asked)** (ganglion) — [duke-of-beans/ganglion-private#225](https://github.com/duke-of-beans/ganglion-private/pull/225), [duke-of-beans/ganglion-private#226](https://github.com/duke-of-beans/ganglion-private/pull/226) · merged, checks green, deployed
 - 2026-12-02 `wo-20261202-3b952420` **Fleet detects a dead Claude sign-in and recovers without anyone noticing it** (ganglion) — [duke-of-beans/ganglion-private#200](https://github.com/duke-of-beans/ganglion-private/pull/200), [duke-of-beans/ganglion-private#201](https://github.com/duke-of-beans/ganglion-private/pull/201) · merged, checks green, deployed
 - 2026-12-02 `wo-20261202-83f40ced` **G7 WSL repair stops before restart; fleet_dispatch multi-capability pin** (ganglion) — [duke-of-beans/ganglion-private#199](https://github.com/duke-of-beans/ganglion-private/pull/199), [duke-of-beans/Gregore-private#1339](https://github.com/duke-of-beans/Gregore-private/pull/1339) · merged, checks green, deployed
 - 2026-12-02 `wo-20261202-3532f69a` **OpenCode lane: adb device access on non-Max lanes, Console key from SafeWord** (ganglion) — [duke-of-beans/ganglion-private#198](https://github.com/duke-of-beans/ganglion-private/pull/198), [duke-of-beans/Gregore-private#1338](https://github.com/duke-of-beans/Gregore-private/pull/1338) · merged, checks green, deployed
@@ -101,5 +102,5 @@ None.
 - 2026-11-25 `wo-20261125-6fdbd90f` **Fleet falls back to the Console credit on the Gateway's empty-balance refusal** (ganglion) — [duke-of-beans/ganglion-private#174](https://github.com/duke-of-beans/ganglion-private/pull/174) · merged, checks green, deployed
 - 2026-11-25 `wo-20261120-37d32d2e` **Fleet default: DeepSeek V4.1 Flash 1017 from confirm run** (ganglion) — [duke-of-beans/ganglion-private#146](https://github.com/duke-of-beans/ganglion-private/pull/146), [duke-of-beans/ops-context#208](https://github.com/duke-of-beans/ops-context/pull/208) · merged, checks green
 
-<!-- work-orders:recorded wo-20261120-37d32d2e wo-20261125-6fdbd90f wo-20261125-744de24f wo-20261125-bc75443a wo-20261125-c2437307 wo-20261125-dd0e65b9 wo-20261128-1c1513b9 wo-20261128-6f240816 wo-20261128-e38bfc52 wo-20261129-ea7e919b wo-20261130-1cf9978b wo-20261130-4283de36 wo-20261130-f274140e wo-20261201-16aa00aa wo-20261201-6b15d56f wo-20261201-a18e0f70 wo-20261202-3532f69a wo-20261202-3b952420 wo-20261202-3dc42b96 wo-20261202-83f40ced wo-20261203-6f4d51a1 wo-20261204-1067eec6 wo-20261204-418b3da7 wo-20261204-51ff5375 wo-20261204-78d22079 wo-20261204-f2ac7b9c wo-20261205-032dc7f8 wo-20261205-0d8ebc49 wo-20261205-2b70a8bf wo-20261205-4108694f wo-20261205-42a0b6dd wo-20261205-4f174814 wo-20261205-58309abb wo-20261205-5af84586 wo-20261205-6076edeb wo-20261205-6359de65 wo-20261205-7f6fd0e0 wo-20261205-81ac9011 wo-20261205-869e1f34 wo-20261205-89cd217f wo-20261205-94ccabb9 wo-20261205-9ed9232e wo-20261205-9eebd674 wo-20261205-a51e1fd2 wo-20261205-a5607a07 wo-20261205-e9127ce9 wo-20261205-f84f714e -->
+<!-- work-orders:recorded wo-20261120-37d32d2e wo-20261125-6fdbd90f wo-20261125-744de24f wo-20261125-bc75443a wo-20261125-c2437307 wo-20261125-dd0e65b9 wo-20261128-1c1513b9 wo-20261128-6f240816 wo-20261128-e38bfc52 wo-20261129-ea7e919b wo-20261130-1cf9978b wo-20261130-4283de36 wo-20261130-f274140e wo-20261201-16aa00aa wo-20261201-6b15d56f wo-20261201-a18e0f70 wo-20261202-3532f69a wo-20261202-3b952420 wo-20261202-3dc42b96 wo-20261202-83f40ced wo-20261203-6f4d51a1 wo-20261204-1067eec6 wo-20261204-418b3da7 wo-20261204-51ff5375 wo-20261204-78d22079 wo-20261204-f2ac7b9c wo-20261205-032dc7f8 wo-20261205-0d8ebc49 wo-20261205-2b70a8bf wo-20261205-4108694f wo-20261205-42a0b6dd wo-20261205-4f174814 wo-20261205-58309abb wo-20261205-5af84586 wo-20261205-6076edeb wo-20261205-6359de65 wo-20261205-7f6fd0e0 wo-20261205-81ac9011 wo-20261205-869e1f34 wo-20261205-89cd217f wo-20261205-94ccabb9 wo-20261205-9ed9232e wo-20261205-9eebd674 wo-20261205-a51e1fd2 wo-20261205-a5607a07 wo-20261205-e9127ce9 wo-20261205-f84f714e wo-20261206-b9176493 -->
 <!-- work-orders:end -->
