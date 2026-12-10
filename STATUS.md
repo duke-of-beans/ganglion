@@ -2,18 +2,17 @@
 
 Status: infra
 Last Updated: 2026-12-10
-Last Recorded: wo-20261210-a7350e85 — g7-admin: close the 10-minute restart gap in the task registration
+Last Recorded: wo-20261205-cfa48faf — AI Gateway credit is empty (empty)
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-10T06:39:49.561Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-10T07:37:23.265Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
 ### Waiting on David
 
-- `wo-20261205-cfa48faf` **AI Gateway credit is empty (empty)** (ganglion) — kicked up: "AI Gateway credit is down to $0.92: OpenCode runs will fail until it is topped up Raised by the fleet watchdog at 2026-12-05T21:46:00.143235+00:00 (incident ga…"
 - `wo-20261205-e4ca7e4d` **Drains can't deadlock: count only running work, register the real status** (ganglion) — kicked up: "appetite:wo-20261205-e4ca7e4d"
 - `wo-20261207-0d84c342` **G7 desktop-hygiene watcher (stray console windows, GitHub sign-in prompts)** (ganglion) — kicked up: "duke-of-beans/ganglion-private#232 clean-context review asks for changes: The credential-helper fix does not converge: when the cortex helper is preceded by an…"
 - `wo-20261208-bbc02925` **G7 console pop-ups survive a reset: watcher registered by the rebuild, and it fixes Claude Desktop's npx servers** (ganglion) — kicked up: "duke-of-beans/ganglion-private#235 clean-context review asks for changes: The npx-to-node rewrite in desktop-hygiene.ps1 builds `$rest` by dropping every argum…"
@@ -22,6 +21,7 @@ _Generated 2026-12-10T06:39:49.561Z from the work-order store. Done means verifi
 
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
+| `wo-20261210-2c1d8b2f` | ganglion | dispatched | JIT runner poller: poll only repos with live PRs (it was ~7k of the GitHub App's 11,150 calls/h) | 2026-12-10 |
 | `wo-20261209-cfe44fbc` | ganglion | drafted | Greg gets it himself: Which fleet machine has a GPU, with model and VRAM | 2026-12-09 |
 | `wo-20261209-da3accf1` | ganglion | drafted | G7 after the reset: BrainSync window back (admin re-register), WSL disk owned by the old account (g7-wsl down) | 2026-12-09 |
 | `wo-20261209-7423c0e2` | ganglion | drafted | G7 NVIDIA driver: GTX 1060 Max-Q has nothing newer than the Dell 462.31 | 2026-12-09 |
@@ -83,6 +83,7 @@ None.
 - 2026-12-10 `wo-20261205-9eebd674` **Fleet incident: run-loop (70e84371b733fe7faba7b7de0e0697c2)** (ganglion) — observe
 - 2026-12-10 `wo-20261205-a51e1fd2` **Claude-lane runs ship their branch past Windows shell noise and non-zero exits** (ganglion) — [duke-of-beans/ganglion-private#211](https://github.com/duke-of-beans/ganglion-private/pull/211) · merged, checks green, deployed
 - 2026-12-10 `wo-20261205-a5607a07` **g7-wsl failed runs: single effector instance, retry source, DB record** (ganglion) — [duke-of-beans/ganglion-private#217](https://github.com/duke-of-beans/ganglion-private/pull/217), [duke-of-beans/ganglion-private#216](https://github.com/duke-of-beans/ganglion-private/pull/216), [duke-of-beans/ganglion-private#220](https://github.com/duke-of-beans/ganglion-private/pull/220), [duke-of-beans/ganglion-private#223](https://github.com/duke-of-beans/ganglion-private/pull/223) · merged, checks green, deployed
+- 2026-12-10 `wo-20261205-cfa48faf` **AI Gateway credit is empty (empty)** (ganglion) — observe
 - 2026-12-10 `wo-20261205-e9127ce9` **Fleet machines repair themselves: quarantine, restart, retry elsewhere** (ganglion) — [duke-of-beans/greg-backend#89](https://github.com/duke-of-beans/greg-backend/pull/89), [duke-of-beans/ganglion-private#209](https://github.com/duke-of-beans/ganglion-private/pull/209), [duke-of-beans/ops-context#364](https://github.com/duke-of-beans/ops-context/pull/364) · merged, checks green
 - 2026-12-10 `wo-20261205-f84f714e` **Router orders work: infra ≈/> revenue > tools > everything else** (ganglion) — [duke-of-beans/greg-backend#91](https://github.com/duke-of-beans/greg-backend/pull/91), [duke-of-beans/ops-context#372](https://github.com/duke-of-beans/ops-context/pull/372) · merged, checks green
 - 2026-12-10 `wo-20261206-b9176493` **Live runs: harden lane (errors fail the run, not the effector; questions actually asked)** (ganglion) — [duke-of-beans/ganglion-private#225](https://github.com/duke-of-beans/ganglion-private/pull/225), [duke-of-beans/ganglion-private#226](https://github.com/duke-of-beans/ganglion-private/pull/226) · merged, checks green, deployed
@@ -106,5 +107,5 @@ None.
 - 2026-11-30 `wo-20261130-4283de36` **Mesh admission: enforce mode in promote()** (ganglion) — [duke-of-beans/greg-backend#81](https://github.com/duke-of-beans/greg-backend/pull/81) · merged, checks green, deployed
 - 2026-11-30 `wo-20261130-f274140e` **Make RTK and the skills pack actually fire on effectors** (ganglion) — [duke-of-beans/ganglion-private#194](https://github.com/duke-of-beans/ganglion-private/pull/194) · merged, checks green, deployed
 
-<!-- work-orders:recorded wo-20261130-1cf9978b wo-20261130-4283de36 wo-20261130-f274140e wo-20261201-16aa00aa wo-20261201-6b15d56f wo-20261201-a18e0f70 wo-20261202-3532f69a wo-20261202-3b952420 wo-20261202-3dc42b96 wo-20261202-83f40ced wo-20261203-6f4d51a1 wo-20261204-1067eec6 wo-20261204-418b3da7 wo-20261204-51ff5375 wo-20261204-78d22079 wo-20261204-f2ac7b9c wo-20261205-032dc7f8 wo-20261205-0d8ebc49 wo-20261205-2b70a8bf wo-20261205-4108694f wo-20261205-42a0b6dd wo-20261205-4f174814 wo-20261205-58309abb wo-20261205-5af84586 wo-20261205-6076edeb wo-20261205-6359de65 wo-20261205-7f6fd0e0 wo-20261205-81ac9011 wo-20261205-869e1f34 wo-20261205-89cd217f wo-20261205-94ccabb9 wo-20261205-9ed9232e wo-20261205-9eebd674 wo-20261205-a51e1fd2 wo-20261205-a5607a07 wo-20261205-e9127ce9 wo-20261205-f84f714e wo-20261206-b9176493 wo-20261206-be70bfc1 wo-20261206-feadc20f wo-20261207-3ef55c6c wo-20261207-68159934 wo-20261207-6af746a2 wo-20261207-7196f00d wo-20261207-776ca447 wo-20261207-acd109a6 wo-20261207-b923be03 wo-20261208-628dafa3 wo-20261210-a7350e85 -->
+<!-- work-orders:recorded wo-20261130-1cf9978b wo-20261130-4283de36 wo-20261130-f274140e wo-20261201-16aa00aa wo-20261201-6b15d56f wo-20261201-a18e0f70 wo-20261202-3532f69a wo-20261202-3b952420 wo-20261202-3dc42b96 wo-20261202-83f40ced wo-20261203-6f4d51a1 wo-20261204-1067eec6 wo-20261204-418b3da7 wo-20261204-51ff5375 wo-20261204-78d22079 wo-20261204-f2ac7b9c wo-20261205-032dc7f8 wo-20261205-0d8ebc49 wo-20261205-2b70a8bf wo-20261205-4108694f wo-20261205-42a0b6dd wo-20261205-4f174814 wo-20261205-58309abb wo-20261205-5af84586 wo-20261205-6076edeb wo-20261205-6359de65 wo-20261205-7f6fd0e0 wo-20261205-81ac9011 wo-20261205-869e1f34 wo-20261205-89cd217f wo-20261205-94ccabb9 wo-20261205-9ed9232e wo-20261205-9eebd674 wo-20261205-a51e1fd2 wo-20261205-a5607a07 wo-20261205-cfa48faf wo-20261205-e9127ce9 wo-20261205-f84f714e wo-20261206-b9176493 wo-20261206-be70bfc1 wo-20261206-feadc20f wo-20261207-3ef55c6c wo-20261207-68159934 wo-20261207-6af746a2 wo-20261207-7196f00d wo-20261207-776ca447 wo-20261207-acd109a6 wo-20261207-b923be03 wo-20261208-628dafa3 wo-20261210-a7350e85 -->
 <!-- work-orders:end -->
