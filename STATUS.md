@@ -1,19 +1,18 @@
 # GANGLION — STATUS
 
 Status: infra
-Last Updated: 2026-12-12
-Last Recorded: wo-20261212-12da320c — Fleet incident: unverified-burst
+Last Updated: 2026-12-14
+Last Recorded: wo-20261214-1592f981 — Fleet incident: unverified-burst
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-12T22:05:39.394Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-14T10:02:54.427Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
 ### Waiting on David
 
-- `wo-20261205-e4ca7e4d` **Drains can't deadlock: count only running work, register the real status** (ganglion) — kicked up: "appetite:wo-20261205-e4ca7e4d"
 - `wo-20261207-0d84c342` **G7 desktop-hygiene watcher (stray console windows, GitHub sign-in prompts)** (ganglion) — kicked up: "duke-of-beans/ganglion-private#232 clean-context review asks for changes: The credential-helper fix does not converge: when the cortex helper is preceded by an…"
 - `wo-20261208-bbc02925` **G7 console pop-ups survive a reset: watcher registered by the rebuild, and it fixes Claude Desktop's npx servers** (ganglion) — kicked up: "duke-of-beans/ganglion-private#235 clean-context review asks for changes: The npx-to-node rewrite in desktop-hygiene.ps1 builds `$rest` by dropping every argum…"
 
@@ -21,6 +20,14 @@ _Generated 2026-12-12T22:05:39.394Z from the work-order store. Done means verifi
 
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
+| `wo-20261214-6d150173` | ganglion | dispatched | Record ganglion_dispatch poll indexes applied live 2026-12-13 | 2026-12-14 |
+| `wo-20261214-c05b9439` | ganglion | drafted | Greg gets it himself: Which MCP servers and plugins are installed in Claude Desktop and Claude Code on G7 and your main machine | 2026-12-14 |
+| `wo-20261214-ada9281b` | ganglion | drafted | Greg did: A live attack on AI agents is spreading; check your MCP setup | 2026-12-14 |
+| `wo-20261213-924eb73d` | ganglion | drafted | Greg gets it himself: Where Greg's fleet run logs and incident history live, with counts of runs by machine and lane | 2026-12-13 |
+| `wo-20261213-039e5046` | ganglion | dispatched | Fleet infra: bound harness worktrees (Sentinel disk full) and unstick JIT runners (409 stale registrations) | 2026-12-13 |
+| `wo-20261213-4af331fe` | ganglion | dispatched | Fuel routing weighs each pool's other users so the fleet never hijacks their fuel | 2026-12-13 |
+| `wo-20261213-b7957bb8` | ganglion | drafted | Dispatch followup re-dispatches into a nonexistent greg-directive repo and blocks the order | 2026-12-13 |
+| `wo-20261213-3283926b` | ganglion | drafted | Greg gets it himself: Which file in ganglion-private holds the durable run log and inbox for live runs | 2026-12-13 |
 | `wo-20261209-cfe44fbc` | ganglion | drafted | Greg gets it himself: Which fleet machine has a GPU, with model and VRAM | 2026-12-09 |
 | `wo-20261209-da3accf1` | ganglion | drafted | G7 after the reset: BrainSync window back (admin re-register), WSL disk owned by the old account (g7-wsl down) | 2026-12-09 |
 | `wo-20261209-7423c0e2` | ganglion | drafted | G7 NVIDIA driver: GTX 1060 Max-Q has nothing newer than the Dell 462.31 | 2026-12-09 |
@@ -32,12 +39,6 @@ _Generated 2026-12-12T22:05:39.394Z from the work-order store. Done means verifi
 | `wo-20261207-318f5df0` | ganglion | drafted | Greg gets it himself: Where fleet effectors set environment variables for Claude lanes | 2026-12-07 |
 | `wo-20261207-d4459c42` | ganglion | drafted | Greg gets it himself: Per-run token totals for fleet Claude runs over the last 30 days, split by turn type | 2026-12-07 |
 | `wo-20261206-7ead9097` | ganglion | drafted | Live runs: live test (steer, answer, rewind) on Sentinel | 2026-12-06 |
-| `wo-20261205-dce2de94` | ganglion | blocked | Failure bursts reach David at once, not after an hour | 2026-12-05 |
-| `wo-20261204-1eab0385` | ganglion | drafted | Greg did: Use the SDK's new 'unfinished at resume' signal to sort crashed jobs | 2026-12-04 |
-| `wo-20261204-66ac6897` | ganglion | drafted | Greg gets it himself: GPU model and free VRAM or RAM on each fleet machine | 2026-12-04 |
-| `wo-20261204-e600a70f` | ganglion | drafted | Prototype for a pitch: New Claude startup failure: unanswered Consumer Terms can silently kill jobs | 2026-12-04 |
-| `wo-20261204-b98eb1be` | ganglion | drafted | Greg gets it himself: Claude Code versions on each fleet machine and each scheduled job | 2026-12-04 |
-| `wo-20261204-204f2368` | ganglion | drafted | Greg did: SDK default flip could silently break your old-Claude-Code jobs | 2026-12-04 |
 
 ### Receipts
 
@@ -49,6 +50,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-14 `wo-20261214-1592f981` **Fleet incident: unverified-burst** (ganglion) — observe
 - 2026-12-12 `wo-20261212-12da320c` **Fleet incident: unverified-burst** (ganglion) — observe
 - 2026-12-12 `wo-20261212-d9438ef0` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — observe
 - 2026-12-12 `wo-20261212-184f09d7` **Fleet incident: pending-stuck** (ganglion) — observe
@@ -98,7 +100,6 @@ None.
 - 2026-12-12 `wo-20261210-617fd22a` **Effector loops report their ticks to the scheduler catalog (Gliacyte loop beats)** (ganglion) — [duke-of-beans/ganglion-private#238](https://github.com/duke-of-beans/ganglion-private/pull/238) · merged, checks green, deployed; in use: task:effector-heartbeat by scheduler at 2026-12-10T15:29:42.506044+00:00; task:effector-poll by scheduler at 2026-12-10T15:29:02.581052+00:00
 - 2026-12-12 `wo-20261210-d1004cee` **GANGLION router loops report their ticks to the scheduler catalog (Gliacyte loop beats)** (ganglion) — [duke-of-beans/greg-backend#92](https://github.com/duke-of-beans/greg-backend/pull/92) · merged, checks green, deployed; in use: task:router-leader by scheduler at 2026-12-10T15:47:26.272694+00:00
 - 2026-12-12 `wo-20261210-ed011aec` **Gliacyte Windows observer on G7: scheduled tasks report to the scheduler catalog** (ganglion) — [duke-of-beans/ganglion-private#239](https://github.com/duke-of-beans/ganglion-private/pull/239) · merged, checks green, deployed; in use: svc:g7-brainsync by scheduler at 2026-12-10T17:39:07.499066+00:00
-- 2026-12-12 `wo-20261210-51a00d30` **Automated fleet work is overspending** (ganglion) — observe
 
-<!-- work-orders:recorded wo-20261201-6b15d56f wo-20261203-6f4d51a1 wo-20261204-1067eec6 wo-20261204-418b3da7 wo-20261204-51ff5375 wo-20261204-78d22079 wo-20261204-f2ac7b9c wo-20261205-032dc7f8 wo-20261205-0d8ebc49 wo-20261205-2b70a8bf wo-20261205-4108694f wo-20261205-42a0b6dd wo-20261205-4f174814 wo-20261205-58309abb wo-20261205-5af84586 wo-20261205-6076edeb wo-20261205-6359de65 wo-20261205-7f6fd0e0 wo-20261205-81ac9011 wo-20261205-869e1f34 wo-20261205-89cd217f wo-20261205-94ccabb9 wo-20261205-9ed9232e wo-20261205-9eebd674 wo-20261205-a51e1fd2 wo-20261205-a5607a07 wo-20261205-cfa48faf wo-20261205-e9127ce9 wo-20261205-f84f714e wo-20261206-b9176493 wo-20261206-be70bfc1 wo-20261206-feadc20f wo-20261207-3ef55c6c wo-20261207-68159934 wo-20261207-6af746a2 wo-20261207-7196f00d wo-20261207-776ca447 wo-20261207-acd109a6 wo-20261207-b923be03 wo-20261208-628dafa3 wo-20261210-2c1d8b2f wo-20261210-51a00d30 wo-20261210-617fd22a wo-20261210-a7350e85 wo-20261210-d1004cee wo-20261210-ed011aec wo-20261212-12da320c wo-20261212-184f09d7 wo-20261212-d9438ef0 wo-20261212-e9474ce8 -->
+<!-- work-orders:recorded wo-20261201-6b15d56f wo-20261203-6f4d51a1 wo-20261204-1067eec6 wo-20261204-418b3da7 wo-20261204-51ff5375 wo-20261204-78d22079 wo-20261204-f2ac7b9c wo-20261205-032dc7f8 wo-20261205-0d8ebc49 wo-20261205-2b70a8bf wo-20261205-4108694f wo-20261205-42a0b6dd wo-20261205-4f174814 wo-20261205-58309abb wo-20261205-5af84586 wo-20261205-6076edeb wo-20261205-6359de65 wo-20261205-7f6fd0e0 wo-20261205-81ac9011 wo-20261205-869e1f34 wo-20261205-89cd217f wo-20261205-94ccabb9 wo-20261205-9ed9232e wo-20261205-9eebd674 wo-20261205-a51e1fd2 wo-20261205-a5607a07 wo-20261205-cfa48faf wo-20261205-e9127ce9 wo-20261205-f84f714e wo-20261206-b9176493 wo-20261206-be70bfc1 wo-20261206-feadc20f wo-20261207-3ef55c6c wo-20261207-68159934 wo-20261207-6af746a2 wo-20261207-7196f00d wo-20261207-776ca447 wo-20261207-acd109a6 wo-20261207-b923be03 wo-20261208-628dafa3 wo-20261210-2c1d8b2f wo-20261210-617fd22a wo-20261210-a7350e85 wo-20261210-d1004cee wo-20261210-ed011aec wo-20261212-12da320c wo-20261212-184f09d7 wo-20261212-d9438ef0 wo-20261212-e9474ce8 wo-20261214-1592f981 -->
 <!-- work-orders:end -->
