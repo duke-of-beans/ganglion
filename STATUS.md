@@ -2,18 +2,18 @@
 
 Status: infra
 Last Updated: 2026-12-17
-Last Recorded: wo-20261217-9d531185 — Greg did: Claude Code can now ask only on risky MCP arguments
+Last Recorded: wo-20261217-8f544291 — Fleet incident: self-repair-failed (g7-wsl)
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-17T19:58:25.220Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-17T21:00:07.789Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
 ### Waiting on David
 
-- `wo-20261217-8f544291` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — kicked up: "g7-wsl was restarted 3 times in 2 h and is still not healthy Raised by the fleet watchdog at 2026-12-17T11:46:00.08893+00:00 (incident self-repair-failed:g7-ws…"
+Nothing.
 
 ### In flight
 
@@ -41,6 +41,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-17 `wo-20261217-8f544291` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — observe
 - 2026-12-17 `wo-20261217-9d531185` **Greg did: Claude Code can now ask only on risky MCP arguments** (ganglion) — [duke-of-beans/ganglion-private#258](https://github.com/duke-of-beans/ganglion-private/pull/258) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-17 `wo-20261217-e5848f19` **Fleet incident: pending-stuck** (ganglion) — observe
 - 2026-12-17 `wo-20261217-5ba06999` **Greg gets it himself: Which repos pin supabase-js, and at what version** (ganglion) — [duke-of-beans/ganglion#92](https://github.com/duke-of-beans/ganglion/pull/92) · merged, checks green
@@ -90,7 +91,6 @@ None.
 - 2026-12-12 `wo-20261206-b9176493` **Live runs: harden lane (errors fail the run, not the effector; questions actually asked)** (ganglion) — [duke-of-beans/ganglion-private#225](https://github.com/duke-of-beans/ganglion-private/pull/225), [duke-of-beans/ganglion-private#226](https://github.com/duke-of-beans/ganglion-private/pull/226) · merged, checks green, deployed
 - 2026-12-12 `wo-20261206-feadc20f` **Fleet incident: run-loop (19fcc3a9440b02c6fa0c22c95da0499c)** (ganglion) — observe
 - 2026-12-12 `wo-20261207-776ca447` **Fleet incident: no-capacity** (ganglion) — observe
-- 2026-12-12 `wo-20261206-be70bfc1` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — observe
 
-<!-- work-orders:recorded wo-20261201-6b15d56f wo-20261203-6f4d51a1 wo-20261204-1067eec6 wo-20261204-418b3da7 wo-20261204-51ff5375 wo-20261204-78d22079 wo-20261204-f2ac7b9c wo-20261205-032dc7f8 wo-20261205-0d8ebc49 wo-20261205-2b70a8bf wo-20261205-4108694f wo-20261205-42a0b6dd wo-20261205-4f174814 wo-20261205-58309abb wo-20261205-5af84586 wo-20261205-6076edeb wo-20261205-6359de65 wo-20261205-7f6fd0e0 wo-20261205-81ac9011 wo-20261205-869e1f34 wo-20261205-89cd217f wo-20261205-94ccabb9 wo-20261205-9ed9232e wo-20261205-9eebd674 wo-20261205-a51e1fd2 wo-20261205-a5607a07 wo-20261205-e9127ce9 wo-20261205-f84f714e wo-20261206-b9176493 wo-20261206-be70bfc1 wo-20261206-feadc20f wo-20261207-776ca447 wo-20261212-12da320c wo-20261212-184f09d7 wo-20261212-d9438ef0 wo-20261212-e9474ce8 wo-20261213-039e5046 wo-20261213-4af331fe wo-20261214-1592f981 wo-20261214-6d150173 wo-20261214-fb060aab wo-20261215-6a1df194 wo-20261215-6c5b19d8 wo-20261216-6545f50d wo-20261216-996fd8f7 wo-20261216-e22e79f3 wo-20261217-5ba06999 wo-20261217-9d531185 wo-20261217-e5848f19 wo-20261217-f85ccf4f -->
+<!-- work-orders:recorded wo-20261201-6b15d56f wo-20261203-6f4d51a1 wo-20261204-1067eec6 wo-20261204-418b3da7 wo-20261204-51ff5375 wo-20261204-78d22079 wo-20261204-f2ac7b9c wo-20261205-032dc7f8 wo-20261205-0d8ebc49 wo-20261205-2b70a8bf wo-20261205-4108694f wo-20261205-42a0b6dd wo-20261205-4f174814 wo-20261205-58309abb wo-20261205-5af84586 wo-20261205-6076edeb wo-20261205-6359de65 wo-20261205-7f6fd0e0 wo-20261205-81ac9011 wo-20261205-869e1f34 wo-20261205-89cd217f wo-20261205-94ccabb9 wo-20261205-9ed9232e wo-20261205-9eebd674 wo-20261205-a51e1fd2 wo-20261205-a5607a07 wo-20261205-e9127ce9 wo-20261205-f84f714e wo-20261206-b9176493 wo-20261206-feadc20f wo-20261207-776ca447 wo-20261212-12da320c wo-20261212-184f09d7 wo-20261212-d9438ef0 wo-20261212-e9474ce8 wo-20261213-039e5046 wo-20261213-4af331fe wo-20261214-1592f981 wo-20261214-6d150173 wo-20261214-fb060aab wo-20261215-6a1df194 wo-20261215-6c5b19d8 wo-20261216-6545f50d wo-20261216-996fd8f7 wo-20261216-e22e79f3 wo-20261217-5ba06999 wo-20261217-8f544291 wo-20261217-9d531185 wo-20261217-e5848f19 wo-20261217-f85ccf4f -->
 <!-- work-orders:end -->
