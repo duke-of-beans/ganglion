@@ -2,18 +2,18 @@
 
 Status: infra
 Last Updated: 2026-12-18
-Last Recorded: wo-20261216-a89c6c75 — Fix the Claude Max fuel orb (usage reader stuck on a masked 404)
+Last Recorded: wo-20261218-32b1549a — Fleet incident: self-repair-failed (g7-wsl)
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-18T18:40:54.104Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-18T20:39:17.809Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
 ### Waiting on David
 
-- `wo-20261218-32b1549a` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — kicked up: "g7-wsl was restarted 3 times in 2 h and is still not healthy Raised by the fleet watchdog at 2026-12-18T11:26:00.064489+00:00 (incident self-repair-failed:g7-w…"
+- `wo-20261218-491b0a83` **Fleet incident: unverified-burst** (ganglion) — kicked up: "3 rows ended completed_unverified in the last 6 h: check their PRs before rerunning Raised by the fleet watchdog at 2026-12-18T18:50:00.147452+00:00 (incident …"
 
 ### In flight
 
@@ -41,6 +41,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-18 `wo-20261218-32b1549a` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — observe
 - 2026-12-18 `wo-20261216-a89c6c75` **Fix the Claude Max fuel orb (usage reader stuck on a masked 404)** (ganglion) — [duke-of-beans/ganglion-private#253](https://github.com/duke-of-beans/ganglion-private/pull/253), [duke-of-beans/ganglion-private#254](https://github.com/duke-of-beans/ganglion-private/pull/254), [duke-of-beans/ganglion-private#255](https://github.com/duke-of-beans/ganglion-private/pull/255) · merged, checks green, deployed
 - 2026-12-18 `wo-20261218-2097bf18` **Greg did: Next step: Claude Code can now ask only on risky MCP arguments** (ganglion) — [duke-of-beans/ganglion-private#262](https://github.com/duke-of-beans/ganglion-private/pull/262) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-18 `wo-20261218-c93dd172` **Greg did: Next step: Claude Code can now ask only on risky MCP arguments** (ganglion) — [duke-of-beans/ganglion-private#261](https://github.com/duke-of-beans/ganglion-private/pull/261) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
@@ -90,7 +91,6 @@ None.
 - 2026-12-12 `wo-20261205-032dc7f8` **Fleet incident: run-loop (c6b1511513ab7579d47b1c9c235dee0a)** (ganglion) — observe
 - 2026-12-12 `wo-20261205-869e1f34` **Live runs C: save points per turn and rewind** (ganglion) — [duke-of-beans/ganglion-private#222](https://github.com/duke-of-beans/ganglion-private/pull/222) · merged, checks green, deployed
 - 2026-12-12 `wo-20261205-58309abb` **Fleet self-repair: stop counting runs our own restart killed** (ganglion) — [duke-of-beans/ganglion-private#221](https://github.com/duke-of-beans/ganglion-private/pull/221) · merged, checks green, deployed
-- 2026-12-12 `wo-20261205-a5607a07` **g7-wsl failed runs: single effector instance, retry source, DB record** (ganglion) — [duke-of-beans/ganglion-private#217](https://github.com/duke-of-beans/ganglion-private/pull/217), [duke-of-beans/ganglion-private#216](https://github.com/duke-of-beans/ganglion-private/pull/216), [duke-of-beans/ganglion-private#220](https://github.com/duke-of-beans/ganglion-private/pull/220), [duke-of-beans/ganglion-private#223](https://github.com/duke-of-beans/ganglion-private/pull/223) · merged, checks green, deployed
 
-<!-- work-orders:recorded wo-20261201-6b15d56f wo-20261203-6f4d51a1 wo-20261204-1067eec6 wo-20261204-418b3da7 wo-20261204-51ff5375 wo-20261204-78d22079 wo-20261204-f2ac7b9c wo-20261205-032dc7f8 wo-20261205-0d8ebc49 wo-20261205-2b70a8bf wo-20261205-4108694f wo-20261205-42a0b6dd wo-20261205-4f174814 wo-20261205-58309abb wo-20261205-5af84586 wo-20261205-6076edeb wo-20261205-6359de65 wo-20261205-7f6fd0e0 wo-20261205-869e1f34 wo-20261205-89cd217f wo-20261205-9ed9232e wo-20261205-9eebd674 wo-20261205-a51e1fd2 wo-20261205-a5607a07 wo-20261205-e9127ce9 wo-20261212-12da320c wo-20261212-184f09d7 wo-20261212-d9438ef0 wo-20261212-e9474ce8 wo-20261213-039e5046 wo-20261213-4af331fe wo-20261214-1592f981 wo-20261214-6d150173 wo-20261214-fb060aab wo-20261215-6a1df194 wo-20261215-6c5b19d8 wo-20261216-6545f50d wo-20261216-996fd8f7 wo-20261216-a89c6c75 wo-20261216-e22e79f3 wo-20261217-57ae4e86 wo-20261217-5ba06999 wo-20261217-8f544291 wo-20261217-91d75099 wo-20261217-9d531185 wo-20261217-c5d12349 wo-20261217-e5848f19 wo-20261217-f85ccf4f wo-20261218-2097bf18 wo-20261218-c93dd172 -->
+<!-- work-orders:recorded wo-20261201-6b15d56f wo-20261203-6f4d51a1 wo-20261204-1067eec6 wo-20261204-418b3da7 wo-20261204-51ff5375 wo-20261204-78d22079 wo-20261204-f2ac7b9c wo-20261205-032dc7f8 wo-20261205-0d8ebc49 wo-20261205-2b70a8bf wo-20261205-4108694f wo-20261205-42a0b6dd wo-20261205-4f174814 wo-20261205-58309abb wo-20261205-5af84586 wo-20261205-6076edeb wo-20261205-6359de65 wo-20261205-7f6fd0e0 wo-20261205-869e1f34 wo-20261205-89cd217f wo-20261205-9ed9232e wo-20261205-9eebd674 wo-20261205-a51e1fd2 wo-20261205-e9127ce9 wo-20261212-12da320c wo-20261212-184f09d7 wo-20261212-d9438ef0 wo-20261212-e9474ce8 wo-20261213-039e5046 wo-20261213-4af331fe wo-20261214-1592f981 wo-20261214-6d150173 wo-20261214-fb060aab wo-20261215-6a1df194 wo-20261215-6c5b19d8 wo-20261216-6545f50d wo-20261216-996fd8f7 wo-20261216-a89c6c75 wo-20261216-e22e79f3 wo-20261217-57ae4e86 wo-20261217-5ba06999 wo-20261217-8f544291 wo-20261217-91d75099 wo-20261217-9d531185 wo-20261217-c5d12349 wo-20261217-e5848f19 wo-20261217-f85ccf4f wo-20261218-2097bf18 wo-20261218-32b1549a wo-20261218-c93dd172 -->
 <!-- work-orders:end -->
