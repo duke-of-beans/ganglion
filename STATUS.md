@@ -7,7 +7,7 @@ Last Recorded: wo-20261218-491b0a83 — Fleet incident: unverified-burst
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-18T23:30:09.667Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-18T23:40:14.139Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
