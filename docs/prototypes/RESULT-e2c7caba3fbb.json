@@ -1,0 +1,29 @@
+{
+  "ran": true,
+  "result": "Found 7 unique self-repair-failed (g7-wsl) incidents in the records history: 2026-12-06, 12-12, 12-15, 12-16, 12-17, 12-18, 12-19 - six in eight days and five consecutive daily failures Dec 15-19. First-record times cluster in the evening UTC (4 of the last 5 at 19:00-21:00, 3 at 21:00), and healing_commands appears zero times in the repo tree or its full history, so the poller is not configured in this codebase (runtime state on g7-wsl still needs fleet logs).",
+  "data": "Git history of STATUS.md in the GANGLION records repo: 263 commits/snapshots scanned for self-repair-failed (g7-wsl) records and healing_commands references. No fleet logs or effector source are present in this worktree.",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Pull g7-wsl effector and router logs for 2026-12-15..19 19:00-21:00 UTC and check whether healing_commands rows are published and acknowledged.",
+      "why": "Repo history proves the recurrence and evening clustering but cannot show runtime poller state or the error text.",
+      "obvious": true,
+      "repo": "duke-of-beans/ganglion-private",
+      "needs_david": null
+    },
+    {
+      "task": "Add incident time and error text to the self-repair-failed record so recurrence charts use real timestamps.",
+      "why": "The records carry only a date and order id, forcing the hour analysis onto record commit times as a proxy.",
+      "obvious": true,
+      "repo": "duke-of-beans/ganglion",
+      "needs_david": null
+    },
+    {
+      "task": "Verify the healing_commands sidecar/poller wiring on g7-wsl against the 2026-12-12 self-repair deploy (ganglion-private#205, #208, #209).",
+      "why": "Recurrence escalates to daily right after that deploy, so a missing or misconfigured poller is the leading hypothesis.",
+      "obvious": false,
+      "repo": "duke-of-beans/ganglion-private",
+      "needs_david": null
+    }
+  ]
+}
