@@ -1,13 +1,13 @@
 # GANGLION — STATUS
 
 Status: infra
-Last Updated: 2026-12-18
-Last Recorded: wo-20261218-491b0a83 — Fleet incident: unverified-burst
+Last Updated: 2026-12-19
+Last Recorded: wo-20261219-9d28e694 — Fleet incident: self-repair-failed (g7-wsl)
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-18T23:40:14.139Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-19T08:12:54.149Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
@@ -41,6 +41,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-19 `wo-20261219-9d28e694` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — observe
 - 2026-12-18 `wo-20261218-491b0a83` **Fleet incident: unverified-burst** (ganglion) — observe
 - 2026-12-18 `wo-20261218-32b1549a` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — observe
 - 2026-12-18 `wo-20261216-a89c6c75` **Fix the Claude Max fuel orb (usage reader stuck on a masked 404)** (ganglion) — [duke-of-beans/ganglion-private#253](https://github.com/duke-of-beans/ganglion-private/pull/253), [duke-of-beans/ganglion-private#254](https://github.com/duke-of-beans/ganglion-private/pull/254), [duke-of-beans/ganglion-private#255](https://github.com/duke-of-beans/ganglion-private/pull/255) · merged, checks green, deployed
@@ -90,7 +91,6 @@ None.
 - 2026-12-12 `wo-20261205-2b70a8bf` **Live runs item A: Agent SDK live lane (claude-live.ts)** (ganglion) — [duke-of-beans/ganglion-private#219](https://github.com/duke-of-beans/ganglion-private/pull/219) · merged, checks green, deployed
 - 2026-12-12 `wo-20261205-9ed9232e` **Fleet incident: run-loop (e3a8cc15ba52ee552f1b6f31a5fe0687)** (ganglion) — observe
 - 2026-12-12 `wo-20261205-032dc7f8` **Fleet incident: run-loop (c6b1511513ab7579d47b1c9c235dee0a)** (ganglion) — observe
-- 2026-12-12 `wo-20261205-869e1f34` **Live runs C: save points per turn and rewind** (ganglion) — [duke-of-beans/ganglion-private#222](https://github.com/duke-of-beans/ganglion-private/pull/222) · merged, checks green, deployed
 
-<!-- work-orders:recorded wo-20261201-6b15d56f wo-20261203-6f4d51a1 wo-20261204-1067eec6 wo-20261204-418b3da7 wo-20261204-51ff5375 wo-20261204-78d22079 wo-20261204-f2ac7b9c wo-20261205-032dc7f8 wo-20261205-0d8ebc49 wo-20261205-2b70a8bf wo-20261205-4108694f wo-20261205-42a0b6dd wo-20261205-4f174814 wo-20261205-5af84586 wo-20261205-6076edeb wo-20261205-6359de65 wo-20261205-7f6fd0e0 wo-20261205-869e1f34 wo-20261205-89cd217f wo-20261205-9ed9232e wo-20261205-9eebd674 wo-20261205-a51e1fd2 wo-20261205-e9127ce9 wo-20261212-12da320c wo-20261212-184f09d7 wo-20261212-d9438ef0 wo-20261212-e9474ce8 wo-20261213-039e5046 wo-20261213-4af331fe wo-20261214-1592f981 wo-20261214-6d150173 wo-20261214-fb060aab wo-20261215-6a1df194 wo-20261215-6c5b19d8 wo-20261216-6545f50d wo-20261216-996fd8f7 wo-20261216-a89c6c75 wo-20261216-e22e79f3 wo-20261217-57ae4e86 wo-20261217-5ba06999 wo-20261217-8f544291 wo-20261217-91d75099 wo-20261217-9d531185 wo-20261217-c5d12349 wo-20261217-e5848f19 wo-20261217-f85ccf4f wo-20261218-2097bf18 wo-20261218-32b1549a wo-20261218-491b0a83 wo-20261218-c93dd172 -->
+<!-- work-orders:recorded wo-20261201-6b15d56f wo-20261203-6f4d51a1 wo-20261204-1067eec6 wo-20261204-418b3da7 wo-20261204-51ff5375 wo-20261204-78d22079 wo-20261204-f2ac7b9c wo-20261205-032dc7f8 wo-20261205-0d8ebc49 wo-20261205-2b70a8bf wo-20261205-4108694f wo-20261205-42a0b6dd wo-20261205-4f174814 wo-20261205-5af84586 wo-20261205-6076edeb wo-20261205-6359de65 wo-20261205-7f6fd0e0 wo-20261205-89cd217f wo-20261205-9ed9232e wo-20261205-9eebd674 wo-20261205-a51e1fd2 wo-20261205-e9127ce9 wo-20261212-12da320c wo-20261212-184f09d7 wo-20261212-d9438ef0 wo-20261212-e9474ce8 wo-20261213-039e5046 wo-20261213-4af331fe wo-20261214-1592f981 wo-20261214-6d150173 wo-20261214-fb060aab wo-20261215-6a1df194 wo-20261215-6c5b19d8 wo-20261216-6545f50d wo-20261216-996fd8f7 wo-20261216-a89c6c75 wo-20261216-e22e79f3 wo-20261217-57ae4e86 wo-20261217-5ba06999 wo-20261217-8f544291 wo-20261217-91d75099 wo-20261217-9d531185 wo-20261217-c5d12349 wo-20261217-e5848f19 wo-20261217-f85ccf4f wo-20261218-2097bf18 wo-20261218-32b1549a wo-20261218-491b0a83 wo-20261218-c93dd172 wo-20261219-9d28e694 -->
 <!-- work-orders:end -->
