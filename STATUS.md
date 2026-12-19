@@ -2,25 +2,25 @@
 
 Status: infra
 Last Updated: 2026-12-19
-Last Recorded: wo-20261208-bbc02925 — G7 console pop-ups survive a reset: watcher registered by the rebuild, and it fixes Claude Desktop's npx servers
+Last Recorded: wo-20261207-0d84c342 — G7 desktop-hygiene watcher (stray console windows, GitHub sign-in prompts)
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-19T22:38:58.219Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-19T23:32:59.745Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
 ### Waiting on David
 
-Nothing.
+- `wo-20261219-31286416` **Fleet incident: pending-stuck** (ganglion) — kicked up: "3 row(s) pending over 30 min, oldest 31 min (e.g. glia-1797715745858-l9j4dw) Raised by the fleet watchdog at 2026-12-19T22:00:00.386242+00:00 (incident pending…"
+- `wo-20261219-f06e6930` **Fleet incident: unverified-burst** (ganglion) — kicked up: "3 rows ended completed_unverified in the last 6 h: check their PRs before rerunning Raised by the fleet watchdog at 2026-12-19T21:44:00.097479+00:00 (incident …"
 
 ### In flight
 
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
 | `wo-20261205-e4ca7e4d` | ganglion | blocked | Drains can't deadlock: count only running work, register the real status | 2026-12-19 |
-| `wo-20261207-0d84c342` | ganglion | in_progress | G7 desktop-hygiene watcher (stray console windows, GitHub sign-in prompts) | 2026-12-19 |
 | `wo-20261218-6686b5e5` | ganglion | drafted | Greg did: Next step: Claude Code can now ask only on risky MCP arguments | 2026-12-18 |
 | `wo-20261216-3afb1d99` | ganglion | drafted | Greg did: Claude Code can now heal a damaged ~/.claude.json on its own | 2026-12-16 |
 | `wo-20261215-6467cfa5` | ganglion | drafted | Greg did: Claude Code now reports when a usage limit resets; make unattended runs sleep, not fail | 2026-12-15 |
@@ -43,6 +43,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-19 `wo-20261207-0d84c342` **G7 desktop-hygiene watcher (stray console windows, GitHub sign-in prompts)** (ganglion) — [duke-of-beans/ganglion-private#232](https://github.com/duke-of-beans/ganglion-private/pull/232), [duke-of-beans/ganglion-private#265](https://github.com/duke-of-beans/ganglion-private/pull/265) · merged, checks green, deployed
 - 2026-12-19 `wo-20261208-bbc02925` **G7 console pop-ups survive a reset: watcher registered by the rebuild, and it fixes Claude Desktop's npx servers** (ganglion) — [duke-of-beans/ganglion-private#235](https://github.com/duke-of-beans/ganglion-private/pull/235), [duke-of-beans/ganglion-private#264](https://github.com/duke-of-beans/ganglion-private/pull/264) · merged, checks green, deployed
 - 2026-12-19 `wo-20261219-f2691e3c` **Fallback effector claims jobs nobody claimed after revivals** (ganglion) — [duke-of-beans/ganglion-private#263](https://github.com/duke-of-beans/ganglion-private/pull/263) · merged, checks green, deployed; in use: task:fleet-wake by scheduler at 2026-12-19T22:27:09.751905+00:00
 - 2026-12-19 `wo-20261219-d2fff32c` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — observe
@@ -78,5 +79,5 @@ None.
 - 2026-12-12 `wo-20261212-184f09d7` **Fleet incident: pending-stuck** (ganglion) — observe
 - 2026-12-12 `wo-20261212-e9474ce8` **Prototype for a pitch: A 4x cheaper near-top model belongs in your next eval lane** (ganglion) — [duke-of-beans/ganglion-private#241](https://github.com/duke-of-beans/ganglion-private/pull/241) · merged, checks green, deployed
 
-<!-- work-orders:recorded wo-20261208-bbc02925 wo-20261212-12da320c wo-20261212-184f09d7 wo-20261212-d9438ef0 wo-20261212-e9474ce8 wo-20261213-039e5046 wo-20261213-4af331fe wo-20261214-1592f981 wo-20261214-6d150173 wo-20261214-fb060aab wo-20261215-6a1df194 wo-20261215-6c5b19d8 wo-20261216-6545f50d wo-20261216-996fd8f7 wo-20261216-a89c6c75 wo-20261216-e22e79f3 wo-20261217-57ae4e86 wo-20261217-5ba06999 wo-20261217-8f544291 wo-20261217-91d75099 wo-20261217-9d531185 wo-20261217-c5d12349 wo-20261217-e5848f19 wo-20261217-f85ccf4f wo-20261218-2097bf18 wo-20261218-32b1549a wo-20261218-491b0a83 wo-20261218-c93dd172 wo-20261219-6e9b4c4b wo-20261219-9b42be28 wo-20261219-9d28e694 wo-20261219-d2fff32c wo-20261219-eec17dab wo-20261219-f2691e3c -->
+<!-- work-orders:recorded wo-20261207-0d84c342 wo-20261208-bbc02925 wo-20261212-12da320c wo-20261212-184f09d7 wo-20261212-d9438ef0 wo-20261212-e9474ce8 wo-20261213-039e5046 wo-20261213-4af331fe wo-20261214-1592f981 wo-20261214-6d150173 wo-20261214-fb060aab wo-20261215-6a1df194 wo-20261215-6c5b19d8 wo-20261216-6545f50d wo-20261216-996fd8f7 wo-20261216-a89c6c75 wo-20261216-e22e79f3 wo-20261217-57ae4e86 wo-20261217-5ba06999 wo-20261217-8f544291 wo-20261217-91d75099 wo-20261217-9d531185 wo-20261217-c5d12349 wo-20261217-e5848f19 wo-20261217-f85ccf4f wo-20261218-2097bf18 wo-20261218-32b1549a wo-20261218-491b0a83 wo-20261218-c93dd172 wo-20261219-6e9b4c4b wo-20261219-9b42be28 wo-20261219-9d28e694 wo-20261219-d2fff32c wo-20261219-eec17dab wo-20261219-f2691e3c -->
 <!-- work-orders:end -->
