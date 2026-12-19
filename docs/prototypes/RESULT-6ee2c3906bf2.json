@@ -1,0 +1,29 @@
+{
+  "ran": true,
+  "result": "Searched this worktree: 0 files invoke `claude -p ... --output-format json`, so there are no parsers to fix here; the real runners live in ganglion-private and greg-backend, which are not in this checkout. Built a flag-gated reader (`GANGLION_CLAUDE_EARLIER_RESULTS`, default off) plus a scanner, with 12 passing tests covering missing, empty and multi-turn `earlier_results`.",
+  "data": "The GANGLION records/docs worktree: the scanner walked every .js/.mjs/.cjs/.ts/.tsx/.py/.sh/.yml/.yaml file and found 0 `claude -p` JSON invocations; 12 node:test cases passed on the parser and scanner.",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Run scan-invocations.mjs against checkouts of duke-of-beans/ganglion-private and duke-of-beans/greg-backend; list each `claude -p` json parser and whether it reads earlier_results.",
+      "why": "The real runners are in those repos, not in this worktree, so the parser audit has not actually been performed yet.",
+      "obvious": true,
+      "repo": "duke-of-beans/ganglion-private",
+      "needs_david": null
+    },
+    {
+      "task": "Capture one real `claude -p --output-format json` payload that had background work start another turn, and record the exact `earlier_results` shape.",
+      "why": "The release note is inference until the actual entry fields are seen; the normalizer currently accepts string, result, text and content forms defensively.",
+      "obvious": true,
+      "repo": "duke-of-beans/ganglion-private",
+      "needs_david": null
+    },
+    {
+      "task": "Swap each flagged runner's direct `.result` read for answerText() with the flag off, then enable it after the payload shape is confirmed.",
+      "why": "This is the behaviour change that stops earlier answers being dropped, and it should follow the audit rather than precede it.",
+      "obvious": false,
+      "repo": "duke-of-beans/ganglion-private",
+      "needs_david": null
+    }
+  ]
+}
