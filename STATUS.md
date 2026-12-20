@@ -2,12 +2,12 @@
 
 Status: infra
 Last Updated: 2026-12-20
-Last Recorded: wo-20261220-decc7bf4 — Greg did: Next step: Claude Code's new earlier_results may change what Greg's headless runs return
+Last Recorded: wo-20261220-7535efb3 — Greg did: Next step: Claude Code's new earlier_results may change what Greg's headless runs return
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-20T01:14:31.106Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-20T02:20:30.832Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
@@ -43,11 +43,12 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-20 `wo-20261220-7535efb3` **Greg did: Next step: Claude Code's new earlier_results may change what Greg's headless runs return** (ganglion) — [duke-of-beans/greg-backend#103](https://github.com/duke-of-beans/greg-backend/pull/103) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-20 `wo-20261219-31286416` **Fleet incident: pending-stuck** (ganglion) — observe
 - 2026-12-20 `wo-20261220-650cebf3` **Greg did: Next step: Claude Code's new earlier_results may change what Greg's headless runs return** (ganglion) — [duke-of-beans/ganglion-private#268](https://github.com/duke-of-beans/ganglion-private/pull/268) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-20 `wo-20261220-9088c7a6` **Greg did: Next step: g7-wsl keeps failing self-repair; check your healing-commands poller** (ganglion) — [duke-of-beans/ganglion#116](https://github.com/duke-of-beans/ganglion/pull/116) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
-- 2026-12-20 `wo-20261220-dd89988c` **Greg did: Next step: g7-wsl keeps failing self-repair; check your healing-commands poller** (ganglion) — [duke-of-beans/ganglion-private#267](https://github.com/duke-of-beans/ganglion-private/pull/267) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-20 `wo-20261220-decc7bf4` **Greg did: Next step: Claude Code's new earlier_results may change what Greg's headless runs return** (ganglion) — [duke-of-beans/ganglion-private#269](https://github.com/duke-of-beans/ganglion-private/pull/269) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
+- 2026-12-20 `wo-20261220-dd89988c` **Greg did: Next step: g7-wsl keeps failing self-repair; check your healing-commands poller** (ganglion) — [duke-of-beans/ganglion-private#267](https://github.com/duke-of-beans/ganglion-private/pull/267) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-20 `wo-20261207-0d84c342` **G7 desktop-hygiene watcher (stray console windows, GitHub sign-in prompts)** (ganglion) — [duke-of-beans/ganglion-private#232](https://github.com/duke-of-beans/ganglion-private/pull/232), [duke-of-beans/ganglion-private#265](https://github.com/duke-of-beans/ganglion-private/pull/265) · merged, checks green, deployed
 - 2026-12-19 `wo-20261208-bbc02925` **G7 console pop-ups survive a reset: watcher registered by the rebuild, and it fixes Claude Desktop's npx servers** (ganglion) — [duke-of-beans/ganglion-private#235](https://github.com/duke-of-beans/ganglion-private/pull/235), [duke-of-beans/ganglion-private#264](https://github.com/duke-of-beans/ganglion-private/pull/264) · merged, checks green, deployed
 - 2026-12-19 `wo-20261219-f2691e3c` **Fallback effector claims jobs nobody claimed after revivals** (ganglion) — [duke-of-beans/ganglion-private#263](https://github.com/duke-of-beans/ganglion-private/pull/263) · merged, checks green, deployed; in use: task:fleet-wake by scheduler at 2026-12-19T22:27:09.751905+00:00
@@ -82,5 +83,5 @@ None.
 - 2026-12-12 `wo-20261212-12da320c` **Fleet incident: unverified-burst** (ganglion) — observe
 - 2026-12-12 `wo-20261212-d9438ef0` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — observe
 
-<!-- work-orders:recorded wo-20261207-0d84c342 wo-20261208-bbc02925 wo-20261212-12da320c wo-20261212-d9438ef0 wo-20261213-039e5046 wo-20261213-4af331fe wo-20261214-1592f981 wo-20261214-6d150173 wo-20261214-fb060aab wo-20261215-6a1df194 wo-20261215-6c5b19d8 wo-20261216-6545f50d wo-20261216-996fd8f7 wo-20261216-a89c6c75 wo-20261216-e22e79f3 wo-20261217-57ae4e86 wo-20261217-5ba06999 wo-20261217-8f544291 wo-20261217-91d75099 wo-20261217-9d531185 wo-20261217-c5d12349 wo-20261217-e5848f19 wo-20261217-f85ccf4f wo-20261218-2097bf18 wo-20261218-32b1549a wo-20261218-491b0a83 wo-20261218-c93dd172 wo-20261219-31286416 wo-20261219-6e9b4c4b wo-20261219-9b42be28 wo-20261219-9d28e694 wo-20261219-d2fff32c wo-20261219-eec17dab wo-20261219-f2691e3c wo-20261220-650cebf3 wo-20261220-9088c7a6 wo-20261220-dd89988c wo-20261220-decc7bf4 -->
+<!-- work-orders:recorded wo-20261207-0d84c342 wo-20261208-bbc02925 wo-20261212-12da320c wo-20261212-d9438ef0 wo-20261213-039e5046 wo-20261213-4af331fe wo-20261214-1592f981 wo-20261214-6d150173 wo-20261214-fb060aab wo-20261215-6a1df194 wo-20261215-6c5b19d8 wo-20261216-6545f50d wo-20261216-996fd8f7 wo-20261216-a89c6c75 wo-20261216-e22e79f3 wo-20261217-57ae4e86 wo-20261217-5ba06999 wo-20261217-8f544291 wo-20261217-91d75099 wo-20261217-9d531185 wo-20261217-c5d12349 wo-20261217-e5848f19 wo-20261217-f85ccf4f wo-20261218-2097bf18 wo-20261218-32b1549a wo-20261218-491b0a83 wo-20261218-c93dd172 wo-20261219-31286416 wo-20261219-6e9b4c4b wo-20261219-9b42be28 wo-20261219-9d28e694 wo-20261219-d2fff32c wo-20261219-eec17dab wo-20261219-f2691e3c wo-20261220-650cebf3 wo-20261220-7535efb3 wo-20261220-9088c7a6 wo-20261220-dd89988c wo-20261220-decc7bf4 -->
 <!-- work-orders:end -->
