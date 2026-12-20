@@ -2,12 +2,12 @@
 
 Status: infra
 Last Updated: 2026-12-20
-Last Recorded: wo-20261220-1c0d434b — Greg did: Next step: Claude Code's new earlier_results may change what Greg's headless runs return
+Last Recorded: wo-20261220-6438906f — Context7 library docs for the fleet's coding agents
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-20T04:39:33.397Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-20T05:15:28.599Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
@@ -32,7 +32,6 @@ _Generated 2026-12-20T04:39:33.397Z from the work-order store. Done means verifi
 | `wo-20261214-ada9281b` | ganglion | drafted | Greg did: A live attack on AI agents is spreading; check your MCP setup | 2026-12-14 |
 | `wo-20261213-924eb73d` | ganglion | drafted | Greg gets it himself: Where Greg's fleet run logs and incident history live, with counts of runs by machine and lane | 2026-12-13 |
 | `wo-20261213-b7957bb8` | ganglion | drafted | Dispatch followup re-dispatches into a nonexistent greg-directive repo and blocks the order | 2026-12-13 |
-| `wo-20261213-3283926b` | ganglion | drafted | Greg gets it himself: Which file in ganglion-private holds the durable run log and inbox for live runs | 2026-12-13 |
 
 ### Receipts
 
@@ -44,6 +43,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-20 `wo-20261220-6438906f` **Context7 library docs for the fleet's coding agents** (ganglion) — [duke-of-beans/ganglion-private#272](https://github.com/duke-of-beans/ganglion-private/pull/272), [duke-of-beans/ops-context#509](https://github.com/duke-of-beans/ops-context/pull/509) · merged, checks green; in use: svc:ganglion-effector by scheduler at 2026-12-20T05:00:56.14084+00:00
 - 2026-12-20 `wo-20261220-1c0d434b` **Greg did: Next step: Claude Code's new earlier_results may change what Greg's headless runs return** (ganglion) — [duke-of-beans/ganglion-private#271](https://github.com/duke-of-beans/ganglion-private/pull/271) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-20 `wo-20261220-7535efb3` **Greg did: Next step: Claude Code's new earlier_results may change what Greg's headless runs return** (ganglion) — [duke-of-beans/greg-backend#103](https://github.com/duke-of-beans/greg-backend/pull/103) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-20 `wo-20261219-31286416` **Fleet incident: pending-stuck** (ganglion) — observe
@@ -83,5 +83,5 @@ None.
 - 2026-12-14 `wo-20261214-fb060aab` **Fleet incident: pending-stuck** (ganglion) — observe
 - 2026-12-14 `wo-20261214-1592f981` **Fleet incident: unverified-burst** (ganglion) — observe
 
-<!-- work-orders:recorded wo-20261207-0d84c342 wo-20261208-bbc02925 wo-20261213-039e5046 wo-20261213-4af331fe wo-20261214-1592f981 wo-20261214-6d150173 wo-20261214-fb060aab wo-20261215-6a1df194 wo-20261215-6c5b19d8 wo-20261216-6545f50d wo-20261216-996fd8f7 wo-20261216-a89c6c75 wo-20261216-e22e79f3 wo-20261217-57ae4e86 wo-20261217-5ba06999 wo-20261217-8f544291 wo-20261217-91d75099 wo-20261217-9d531185 wo-20261217-c5d12349 wo-20261217-e5848f19 wo-20261217-f85ccf4f wo-20261218-2097bf18 wo-20261218-32b1549a wo-20261218-491b0a83 wo-20261218-c93dd172 wo-20261219-31286416 wo-20261219-6e9b4c4b wo-20261219-9b42be28 wo-20261219-9d28e694 wo-20261219-d2fff32c wo-20261219-eec17dab wo-20261219-f2691e3c wo-20261220-1c0d434b wo-20261220-650cebf3 wo-20261220-7535efb3 wo-20261220-9088c7a6 wo-20261220-dd89988c wo-20261220-decc7bf4 -->
+<!-- work-orders:recorded wo-20261207-0d84c342 wo-20261208-bbc02925 wo-20261213-039e5046 wo-20261213-4af331fe wo-20261214-1592f981 wo-20261214-6d150173 wo-20261214-fb060aab wo-20261215-6a1df194 wo-20261215-6c5b19d8 wo-20261216-6545f50d wo-20261216-996fd8f7 wo-20261216-a89c6c75 wo-20261216-e22e79f3 wo-20261217-57ae4e86 wo-20261217-5ba06999 wo-20261217-8f544291 wo-20261217-91d75099 wo-20261217-9d531185 wo-20261217-c5d12349 wo-20261217-e5848f19 wo-20261217-f85ccf4f wo-20261218-2097bf18 wo-20261218-32b1549a wo-20261218-491b0a83 wo-20261218-c93dd172 wo-20261219-31286416 wo-20261219-6e9b4c4b wo-20261219-9b42be28 wo-20261219-9d28e694 wo-20261219-d2fff32c wo-20261219-eec17dab wo-20261219-f2691e3c wo-20261220-1c0d434b wo-20261220-6438906f wo-20261220-650cebf3 wo-20261220-7535efb3 wo-20261220-9088c7a6 wo-20261220-dd89988c wo-20261220-decc7bf4 -->
 <!-- work-orders:end -->
