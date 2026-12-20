@@ -2,12 +2,12 @@
 
 Status: infra
 Last Updated: 2026-12-20
-Last Recorded: wo-20261220-6438906f — Context7 library docs for the fleet's coding agents
+Last Recorded: wo-20261220-9818c1ce — Fleet incident: pending-stuck
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-20T05:15:28.599Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-20T06:15:34.505Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
@@ -20,18 +20,8 @@ _Generated 2026-12-20T05:15:28.599Z from the work-order store. Done means verifi
 
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
+| `wo-20261220-e23b68f8` | ganglion | dispatched | Self-hosted library docs server for the fleet | 2026-12-20 |
 | `wo-20261219-a7014259` | ganglion | dispatched | G7 admin effector reports exit-code evidence (false unverified-burst) | 2026-12-19 |
-| `wo-20261205-e4ca7e4d` | ganglion | blocked | Drains can't deadlock: count only running work, register the real status | 2026-12-19 |
-| `wo-20261218-6686b5e5` | ganglion | drafted | Greg did: Next step: Claude Code can now ask only on risky MCP arguments | 2026-12-18 |
-| `wo-20261216-3afb1d99` | ganglion | drafted | Greg did: Claude Code can now heal a damaged ~/.claude.json on its own | 2026-12-16 |
-| `wo-20261215-6467cfa5` | ganglion | drafted | Greg did: Claude Code now reports when a usage limit resets; make unattended runs sleep, not fail | 2026-12-15 |
-| `wo-20261214-f3224bba` | ganglion | blocked | Fleet placement: no-model script actions skip the fuel gate; Greg's repo work runs on any free Linux machine | 2026-12-14 |
-| `wo-20261214-11aa1f75` | ganglion | drafted | Greg did: Check whether the new filesystem MCP release fixes your path errors | 2026-12-14 |
-| `wo-20261214-e90ed0e9` | ganglion | drafted | Greg gets it himself: Which local models are pulled on your Ollama installs, and the GPU and RAM of each fleet machine | 2026-12-14 |
-| `wo-20261214-c05b9439` | ganglion | drafted | Greg gets it himself: Which MCP servers and plugins are installed in Claude Desktop and Claude Code on G7 and your main machine | 2026-12-14 |
-| `wo-20261214-ada9281b` | ganglion | drafted | Greg did: A live attack on AI agents is spreading; check your MCP setup | 2026-12-14 |
-| `wo-20261213-924eb73d` | ganglion | drafted | Greg gets it himself: Where Greg's fleet run logs and incident history live, with counts of runs by machine and lane | 2026-12-13 |
-| `wo-20261213-b7957bb8` | ganglion | drafted | Dispatch followup re-dispatches into a nonexistent greg-directive repo and blocks the order | 2026-12-13 |
 
 ### Receipts
 
@@ -44,6 +34,7 @@ None.
 ### Recently recorded (last 30 days)
 
 - 2026-12-20 `wo-20261220-6438906f` **Context7 library docs for the fleet's coding agents** (ganglion) — [duke-of-beans/ganglion-private#272](https://github.com/duke-of-beans/ganglion-private/pull/272), [duke-of-beans/ops-context#509](https://github.com/duke-of-beans/ops-context/pull/509) · merged, checks green; in use: svc:ganglion-effector by scheduler at 2026-12-20T05:00:56.14084+00:00
+- 2026-12-20 `wo-20261220-9818c1ce` **Fleet incident: pending-stuck** (ganglion) — observe
 - 2026-12-20 `wo-20261220-1c0d434b` **Greg did: Next step: Claude Code's new earlier_results may change what Greg's headless runs return** (ganglion) — [duke-of-beans/ganglion-private#271](https://github.com/duke-of-beans/ganglion-private/pull/271) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-20 `wo-20261220-7535efb3` **Greg did: Next step: Claude Code's new earlier_results may change what Greg's headless runs return** (ganglion) — [duke-of-beans/greg-backend#103](https://github.com/duke-of-beans/greg-backend/pull/103) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-20 `wo-20261219-31286416` **Fleet incident: pending-stuck** (ganglion) — observe
@@ -54,34 +45,6 @@ None.
 - 2026-12-20 `wo-20261207-0d84c342` **G7 desktop-hygiene watcher (stray console windows, GitHub sign-in prompts)** (ganglion) — [duke-of-beans/ganglion-private#232](https://github.com/duke-of-beans/ganglion-private/pull/232), [duke-of-beans/ganglion-private#265](https://github.com/duke-of-beans/ganglion-private/pull/265) · merged, checks green, deployed
 - 2026-12-19 `wo-20261208-bbc02925` **G7 console pop-ups survive a reset: watcher registered by the rebuild, and it fixes Claude Desktop's npx servers** (ganglion) — [duke-of-beans/ganglion-private#235](https://github.com/duke-of-beans/ganglion-private/pull/235), [duke-of-beans/ganglion-private#264](https://github.com/duke-of-beans/ganglion-private/pull/264) · merged, checks green, deployed
 - 2026-12-19 `wo-20261219-f2691e3c` **Fallback effector claims jobs nobody claimed after revivals** (ganglion) — [duke-of-beans/ganglion-private#263](https://github.com/duke-of-beans/ganglion-private/pull/263) · merged, checks green, deployed; in use: task:fleet-wake by scheduler at 2026-12-19T22:27:09.751905+00:00
-- 2026-12-19 `wo-20261219-d2fff32c` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — observe
-- 2026-12-19 `wo-20261219-eec17dab` **Greg did: Claude Code's new earlier_results may change what Greg's headless runs return** (ganglion) — [duke-of-beans/ganglion#108](https://github.com/duke-of-beans/ganglion/pull/108) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
-- 2026-12-19 `wo-20261219-6e9b4c4b` **Greg gets it himself: Greg's incident log for repeating fleet incidents (self-repair-failed, unverified-burst, pending-stuck)** (ganglion) — [duke-of-beans/ganglion#107](https://github.com/duke-of-beans/ganglion/pull/107) · merged, checks green
-- 2026-12-19 `wo-20261219-9b42be28` **Greg did: g7-wsl keeps failing self-repair; check your healing-commands poller** (ganglion) — [duke-of-beans/ganglion#106](https://github.com/duke-of-beans/ganglion/pull/106) · merged, checks green
-- 2026-12-19 `wo-20261219-9d28e694` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — observe
-- 2026-12-18 `wo-20261218-491b0a83` **Fleet incident: unverified-burst** (ganglion) — observe
-- 2026-12-18 `wo-20261218-32b1549a` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — observe
-- 2026-12-18 `wo-20261216-a89c6c75` **Fix the Claude Max fuel orb (usage reader stuck on a masked 404)** (ganglion) — [duke-of-beans/ganglion-private#253](https://github.com/duke-of-beans/ganglion-private/pull/253), [duke-of-beans/ganglion-private#254](https://github.com/duke-of-beans/ganglion-private/pull/254), [duke-of-beans/ganglion-private#255](https://github.com/duke-of-beans/ganglion-private/pull/255) · merged, checks green, deployed
-- 2026-12-18 `wo-20261218-2097bf18` **Greg did: Next step: Claude Code can now ask only on risky MCP arguments** (ganglion) — [duke-of-beans/ganglion-private#262](https://github.com/duke-of-beans/ganglion-private/pull/262) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
-- 2026-12-18 `wo-20261218-c93dd172` **Greg did: Next step: Claude Code can now ask only on risky MCP arguments** (ganglion) — [duke-of-beans/ganglion-private#261](https://github.com/duke-of-beans/ganglion-private/pull/261) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
-- 2026-12-17 `wo-20261217-57ae4e86` **Fleet incident: unverified-burst** (ganglion) — observe
-- 2026-12-17 `wo-20261217-c5d12349` **Greg did: Next step: Claude Code can now ask only on risky MCP arguments** (ganglion) — [duke-of-beans/ganglion-private#260](https://github.com/duke-of-beans/ganglion-private/pull/260) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
-- 2026-12-17 `wo-20261217-91d75099` **Greg did: Next step: Claude Code can now ask only on risky MCP arguments** (ganglion) — [duke-of-beans/ganglion-private#259](https://github.com/duke-of-beans/ganglion-private/pull/259) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
-- 2026-12-17 `wo-20261217-8f544291` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — observe
-- 2026-12-17 `wo-20261217-9d531185` **Greg did: Claude Code can now ask only on risky MCP arguments** (ganglion) — [duke-of-beans/ganglion-private#258](https://github.com/duke-of-beans/ganglion-private/pull/258) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
-- 2026-12-17 `wo-20261217-e5848f19` **Fleet incident: pending-stuck** (ganglion) — observe
-- 2026-12-17 `wo-20261217-5ba06999` **Greg gets it himself: Which repos pin supabase-js, and at what version** (ganglion) — [duke-of-beans/ganglion#92](https://github.com/duke-of-beans/ganglion/pull/92) · merged, checks green
-- 2026-12-17 `wo-20261217-f85ccf4f` **AI Gateway credit is empty (empty)** (ganglion) — observe
-- 2026-12-17 `wo-20261216-e22e79f3` **Fleet incident: unverified-burst** (ganglion) — observe
-- 2026-12-16 `wo-20261216-6545f50d` **Router honours David's fuel override on auto rows** (ganglion) — [duke-of-beans/greg-backend#102](https://github.com/duke-of-beans/greg-backend/pull/102) · merged, checks green, deployed; in use: organ:fuel-governor by scheduler at 2026-12-16T21:25:04.241579+00:00
-- 2026-12-16 `wo-20261216-996fd8f7` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — observe
-- 2026-12-15 `wo-20261215-6a1df194` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — observe
-- 2026-12-15 `wo-20261215-6c5b19d8` **Fleet incident: pending-stuck** (ganglion) — observe
-- 2026-12-14 `wo-20261214-6d150173` **Record ganglion_dispatch poll indexes applied live 2026-12-13** (ganglion) — [duke-of-beans/ganglion-private#247](https://github.com/duke-of-beans/ganglion-private/pull/247) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
-- 2026-12-14 `wo-20261213-039e5046` **Fleet infra: bound harness worktrees (Sentinel disk full) and unstick JIT runners (409 stale registrations)** (ganglion) — [duke-of-beans/ganglion-private#244](https://github.com/duke-of-beans/ganglion-private/pull/244), [duke-of-beans/ganglion-private#245](https://github.com/duke-of-beans/ganglion-private/pull/245), [duke-of-beans/ganglion-private#246](https://github.com/duke-of-beans/ganglion-private/pull/246) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
-- 2026-12-14 `wo-20261213-4af331fe` **Fuel routing weighs each pool's other users so the fleet never hijacks their fuel** (ganglion) — [duke-of-beans/Gregore-private#1610](https://github.com/duke-of-beans/Gregore-private/pull/1610), [duke-of-beans/greg-backend#94](https://github.com/duke-of-beans/greg-backend/pull/94), [duke-of-beans/greg-backend#95](https://github.com/duke-of-beans/greg-backend/pull/95), [duke-of-beans/ops-context#458](https://github.com/duke-of-beans/ops-context/pull/458), [duke-of-beans/Gregore-private#1613](https://github.com/duke-of-beans/Gregore-private/pull/1613), [duke-of-beans/greg-backend#96](https://github.com/duke-of-beans/greg-backend/pull/96) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
-- 2026-12-14 `wo-20261214-fb060aab` **Fleet incident: pending-stuck** (ganglion) — observe
-- 2026-12-14 `wo-20261214-1592f981` **Fleet incident: unverified-burst** (ganglion) — observe
 
-<!-- work-orders:recorded wo-20261207-0d84c342 wo-20261208-bbc02925 wo-20261213-039e5046 wo-20261213-4af331fe wo-20261214-1592f981 wo-20261214-6d150173 wo-20261214-fb060aab wo-20261215-6a1df194 wo-20261215-6c5b19d8 wo-20261216-6545f50d wo-20261216-996fd8f7 wo-20261216-a89c6c75 wo-20261216-e22e79f3 wo-20261217-57ae4e86 wo-20261217-5ba06999 wo-20261217-8f544291 wo-20261217-91d75099 wo-20261217-9d531185 wo-20261217-c5d12349 wo-20261217-e5848f19 wo-20261217-f85ccf4f wo-20261218-2097bf18 wo-20261218-32b1549a wo-20261218-491b0a83 wo-20261218-c93dd172 wo-20261219-31286416 wo-20261219-6e9b4c4b wo-20261219-9b42be28 wo-20261219-9d28e694 wo-20261219-d2fff32c wo-20261219-eec17dab wo-20261219-f2691e3c wo-20261220-1c0d434b wo-20261220-6438906f wo-20261220-650cebf3 wo-20261220-7535efb3 wo-20261220-9088c7a6 wo-20261220-dd89988c wo-20261220-decc7bf4 -->
+<!-- work-orders:recorded wo-20261207-0d84c342 wo-20261208-bbc02925 wo-20261219-31286416 wo-20261219-f2691e3c wo-20261220-1c0d434b wo-20261220-6438906f wo-20261220-650cebf3 wo-20261220-7535efb3 wo-20261220-9088c7a6 wo-20261220-9818c1ce wo-20261220-dd89988c wo-20261220-decc7bf4 -->
 <!-- work-orders:end -->
