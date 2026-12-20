@@ -1,0 +1,29 @@
+{
+  "ran": true,
+  "result": "Extended the self-repair recurrence scanner with a record formatter/parser for `incident-at <ISO>` and `error: <text>`, and made the hour histogram prefer the real incident time over commit times; 13 node:test cases pass. Running it over the 277 STATUS.md snapshots finds 8 self-repair-failed incidents, but 0 historical records carry incident time or error text, so the existing chart still falls back to record times until the STATUS.md record step adopts the format.",
+  "data": "node --test docs/prototypes/wo-20261219-9b42be28/scan-self-repair.test.mjs (13 tests) and node docs/prototypes/wo-20261219-9b42be28/scan-self-repair.mjs --json over the git history of STATUS.md (277 snapshots) in the GANGLION records repo.",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Call formatIncidentRecord() from the record step that writes STATUS.md in ganglion-private so new self-repair-failed rows emit incident-at and error text.",
+      "why": "The formatter and parser are in this repo, but the actual record writer lives in ganglion-private; until it emits the markers, charts still fall back to commit times.",
+      "obvious": true,
+      "repo": "duke-of-beans/ganglion-private",
+      "needs_david": null
+    },
+    {
+      "task": "Backfill incident-at and error text for the 8 existing self-repair-failed records from the portfolio.orders rows and g7-wsl logs.",
+      "why": "No historical record carries either field, so the current chart still uses commit times for all 8 incidents.",
+      "obvious": true,
+      "repo": "duke-of-beans/ganglion-private",
+      "needs_david": null
+    },
+    {
+      "task": "Re-run the scanner after the first enriched record lands and confirm incidentTimesKnown and errorTextCount are non-zero.",
+      "why": "That proves the new format survives the record step and that recurrence charts now use real incident timestamps.",
+      "obvious": true,
+      "repo": "duke-of-beans/ganglion",
+      "needs_david": null
+    }
+  ]
+}
