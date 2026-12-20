@@ -2,11 +2,13 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
   parseIncidentLine,
+  formatIncidentRecord,
   extractIncidents,
   dedupeIncidents,
   dayGaps,
   longestDailyStreak,
   hourHistogram,
+  incidentTime,
   summarise,
 } from "./scan-self-repair.mjs";
 
@@ -49,6 +51,46 @@ test("computes gaps and the longest consecutive-day run", () => {
   assert.equal(longestDailyStreak(["2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19"]), 3);
 });
 
+test("parses the incident time and error text when the record carries them", () => {
+  const inc = parseIncidentLine(
+    line("2026-12-19", "wo-20261219-9d28e694") +
+      " · incident-at 2026-12-19T21:07:33Z · error: healing_commands spawn ENOENT",
+  );
+  assert.equal(inc.incidentAt, "2026-12-19T21:07:33Z");
+  assert.equal(inc.error, "healing_commands spawn ENOENT");
+});
+
+test("legacy records keep null incident time and error text", () => {
+  const inc = parseIncidentLine(line("2026-12-18", "wo-20261218-32b1549a"));
+  assert.equal(inc.incidentAt, null);
+  assert.equal(inc.error, null);
+});
+
+test("formats a record carrying incident time and error text that parses back", () => {
+  const text = formatIncidentRecord({
+    order: "wo-20261220-9088c7a6",
+    incidentAt: "2026-12-20T19:03:11Z",
+    error: "restart timed   out",
+  });
+  const inc = parseIncidentLine(text);
+  assert.equal(inc.recordedDate, "2026-12-20");
+  assert.equal(inc.order, "wo-20261220-9088c7a6");
+  assert.equal(inc.incidentAt, "2026-12-20T19:03:11Z");
+  assert.equal(inc.error, "restart timed out");
+});
+
+test("dedupe keeps incident time and error text when a later snapshot adds them", () => {
+  const legacy = { ...parseIncidentLine(line("2026-12-19", "wo-20261219-9d28e694")), recordedAt: "2026-12-19T08:13:00Z" };
+  const enriched = parseIncidentLine(
+    line("2026-12-19", "wo-20261219-9d28e694") +
+      " · incident-at 2026-12-19T21:07:33Z · error: healing_commands spawn ENOENT",
+  );
+  const [inc] = dedupeIncidents([legacy, enriched]);
+  assert.equal(inc.incidentAt, "2026-12-19T21:07:33Z");
+  assert.equal(inc.error, "healing_commands spawn ENOENT");
+  assert.equal(inc.recordedAt, "2026-12-19T08:13:00Z");
+});
+
 test("buckets record times by UTC hour when times exist", () => {
   const hist = hourHistogram([
     { recordedAt: "2026-12-19T08:13:00Z" },
@@ -56,7 +98,16 @@ test("buckets record times by UTC hour when times exist", () => {
     { recordedAt: "2026-12-17T21:05:00Z" },
     {},
   ]);
-  assert.deepEqual(hist, { hist: { 8: 2, 21: 1 }, known: 3 });
+  assert.deepEqual(hist, { hist: { 8: 2, 21: 1 }, known: 3, fromIncident: 0 });
+});
+
+test("prefers the real incident time over the record commit time", () => {
+  const legacy = { recordedAt: "2026-12-19T08:13:00Z" };
+  const enriched = { recordedAt: "2026-12-19T08:13:00Z", incidentAt: "2026-12-19T21:07:33Z" };
+  assert.equal(incidentTime(enriched), "2026-12-19T21:07:33Z");
+  assert.equal(incidentTime(legacy), "2026-12-19T08:13:00Z");
+  const hist = hourHistogram([legacy, enriched]);
+  assert.deepEqual(hist, { hist: { 8: 1, 21: 1 }, known: 2, fromIncident: 1 });
 });
 
 test("summarise counts, dates, gaps and healing references", () => {
@@ -71,4 +122,18 @@ test("summarise counts, dates, gaps and healing references", () => {
   assert.equal(s.lastDate, "2026-12-17");
   assert.equal(s.longestConsecutiveDays, 3);
   assert.equal(s.healingCommandsReferences, 0);
+  assert.equal(s.errorTextCount, 0);
+});
+
+test("summarise reports how many records carry real incident times and errors", () => {
+  const legacy = parseIncidentLine(line("2026-12-18", "wo-20261218-32b1549a"));
+  const enriched = parseIncidentLine(
+    line("2026-12-19", "wo-20261219-9d28e694") +
+      " · incident-at 2026-12-19T21:07:33Z · error: healing_commands spawn ENOENT",
+  );
+  const s = summarise([legacy, enriched], 4, []);
+  assert.equal(s.incidentTimesKnown, 1);
+  assert.equal(s.errorTextCount, 1);
+  assert.equal(s.hasIncidentErrorText, true);
+  assert.equal(s.recordHourUtc[21], 1);
 });
