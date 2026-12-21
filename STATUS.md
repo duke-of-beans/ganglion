@@ -2,19 +2,18 @@
 
 Status: infra
 Last Updated: 2026-12-21
-Last Recorded: wo-20261221-6ae20ce5 — Fleet incident: unverified-burst
+Last Recorded: wo-20261220-9717e3f0 — Fleet incident: self-repair-failed (g7-wsl)
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-21T14:59:23.810Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-21T22:14:18.970Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
 ### Waiting on David
 
 - `wo-20261220-566a2049` **Greg did: Next step: Claude Code's new earlier_results may change what Greg's headless runs return** (ganglion) — kicked up: "duke-of-beans/ganglion-private#270 clean-context review asks for changes: The PR adds only a result file documenting that the fixture does not exist; it does n…"
-- `wo-20261220-9717e3f0` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — kicked up: "g7-wsl was restarted 3 times in 2 h and is still not healthy Raised by the fleet watchdog at 2026-12-20T11:52:00.056027+00:00 (incident self-repair-failed:g7-w…"
 
 ### In flight
 
@@ -46,6 +45,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-21 `wo-20261220-9717e3f0` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — observe
 - 2026-12-21 `wo-20261221-6ae20ce5` **Fleet incident: unverified-burst** (ganglion) — observe
 - 2026-12-21 `wo-20261221-d6df8685` **Backlog L2: GANGLION-specific POSTCOG config (currently reuses DEFAULT_CONFIG for both lanes — a real config tuned for dispatch-kind actions is future work)** (ganglion) — [duke-of-beans/ganglion-private#284](https://github.com/duke-of-beans/ganglion-private/pull/284) · merged, checks green, deployed
 - 2026-12-21 `wo-20261221-76e4384f` **Backlog L3: Streaming execute output (v1 uses execSync, buffers full output)** (ganglion) — [duke-of-beans/ganglion-private#283](https://github.com/duke-of-beans/ganglion-private/pull/283) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
@@ -95,7 +95,6 @@ None.
 - 2026-12-14 `wo-20261213-039e5046` **Fleet infra: bound harness worktrees (Sentinel disk full) and unstick JIT runners (409 stale registrations)** (ganglion) — [duke-of-beans/ganglion-private#244](https://github.com/duke-of-beans/ganglion-private/pull/244), [duke-of-beans/ganglion-private#245](https://github.com/duke-of-beans/ganglion-private/pull/245), [duke-of-beans/ganglion-private#246](https://github.com/duke-of-beans/ganglion-private/pull/246) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-14 `wo-20261213-4af331fe` **Fuel routing weighs each pool's other users so the fleet never hijacks their fuel** (ganglion) — [duke-of-beans/Gregore-private#1610](https://github.com/duke-of-beans/Gregore-private/pull/1610), [duke-of-beans/greg-backend#94](https://github.com/duke-of-beans/greg-backend/pull/94), [duke-of-beans/greg-backend#95](https://github.com/duke-of-beans/greg-backend/pull/95), [duke-of-beans/ops-context#458](https://github.com/duke-of-beans/ops-context/pull/458), [duke-of-beans/Gregore-private#1613](https://github.com/duke-of-beans/Gregore-private/pull/1613), [duke-of-beans/greg-backend#96](https://github.com/duke-of-beans/greg-backend/pull/96) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-14 `wo-20261214-fb060aab` **Fleet incident: pending-stuck** (ganglion) — observe
-- 2026-12-14 `wo-20261214-1592f981` **Fleet incident: unverified-burst** (ganglion) — observe
 
-<!-- work-orders:recorded wo-20261202-3dc42b96 wo-20261207-0d84c342 wo-20261208-bbc02925 wo-20261213-039e5046 wo-20261213-4af331fe wo-20261214-1592f981 wo-20261214-6d150173 wo-20261214-fb060aab wo-20261215-6a1df194 wo-20261215-6c5b19d8 wo-20261216-6545f50d wo-20261216-996fd8f7 wo-20261216-a89c6c75 wo-20261216-e22e79f3 wo-20261217-57ae4e86 wo-20261217-5ba06999 wo-20261217-8f544291 wo-20261217-91d75099 wo-20261217-9d531185 wo-20261217-c5d12349 wo-20261217-e5848f19 wo-20261217-f85ccf4f wo-20261218-2097bf18 wo-20261218-32b1549a wo-20261218-491b0a83 wo-20261218-c93dd172 wo-20261219-31286416 wo-20261219-6e9b4c4b wo-20261219-9b42be28 wo-20261219-9d28e694 wo-20261219-d2fff32c wo-20261219-eec17dab wo-20261219-f06e6930 wo-20261219-f2691e3c wo-20261220-1c0d434b wo-20261220-5d099b42 wo-20261220-6438906f wo-20261220-650cebf3 wo-20261220-7535efb3 wo-20261220-8e0f4a01 wo-20261220-9088c7a6 wo-20261220-9818c1ce wo-20261220-d68a2eab wo-20261220-dd89988c wo-20261220-decc7bf4 wo-20261220-e23b68f8 wo-20261221-6ae20ce5 wo-20261221-76e4384f wo-20261221-b1ee2b89 wo-20261221-d6df8685 -->
+<!-- work-orders:recorded wo-20261202-3dc42b96 wo-20261207-0d84c342 wo-20261208-bbc02925 wo-20261213-039e5046 wo-20261213-4af331fe wo-20261214-6d150173 wo-20261214-fb060aab wo-20261215-6a1df194 wo-20261215-6c5b19d8 wo-20261216-6545f50d wo-20261216-996fd8f7 wo-20261216-a89c6c75 wo-20261216-e22e79f3 wo-20261217-57ae4e86 wo-20261217-5ba06999 wo-20261217-8f544291 wo-20261217-91d75099 wo-20261217-9d531185 wo-20261217-c5d12349 wo-20261217-e5848f19 wo-20261217-f85ccf4f wo-20261218-2097bf18 wo-20261218-32b1549a wo-20261218-491b0a83 wo-20261218-c93dd172 wo-20261219-31286416 wo-20261219-6e9b4c4b wo-20261219-9b42be28 wo-20261219-9d28e694 wo-20261219-d2fff32c wo-20261219-eec17dab wo-20261219-f06e6930 wo-20261219-f2691e3c wo-20261220-1c0d434b wo-20261220-5d099b42 wo-20261220-6438906f wo-20261220-650cebf3 wo-20261220-7535efb3 wo-20261220-8e0f4a01 wo-20261220-9088c7a6 wo-20261220-9717e3f0 wo-20261220-9818c1ce wo-20261220-d68a2eab wo-20261220-dd89988c wo-20261220-decc7bf4 wo-20261220-e23b68f8 wo-20261221-6ae20ce5 wo-20261221-76e4384f wo-20261221-b1ee2b89 wo-20261221-d6df8685 -->
 <!-- work-orders:end -->
