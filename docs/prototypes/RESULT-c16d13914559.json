@@ -1,0 +1,22 @@
+{
+  "ran": true,
+  "result": "Scanned this repo: 3 JSON.parse hits in 2 files, all under docs/prototypes. Only 1 is non-test code (parseClaudeJson, which parses the CLI envelope, not model text), so no production model-JSON parsing here is exposed. Added a shared repairJson/parseModelJson helper with 3 passing tests. The 5.6 claim is unverified because the docs were not read.",
+  "data": "this repo's working tree (grep JSON.parse, excluding node_modules); other repos not reachable",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Run the same JSON.parse/schema-validate grep across the other Greg and GANGLION repos that call Claude.",
+      "why": "This repo has no production model-JSON parsing, so the real exposure is elsewhere.",
+      "obvious": true,
+      "repo": "silent-ampersand/ganglion",
+      "needs_david": null
+    },
+    {
+      "task": "Read the Claude 5.6 structured-output docs and confirm the schema guarantee change and failed-call billing.",
+      "why": "The whole idea rests on HN titles.",
+      "obvious": false,
+      "repo": "silent-ampersand/ganglion",
+      "needs_david": null
+    }
+  ]
+}
