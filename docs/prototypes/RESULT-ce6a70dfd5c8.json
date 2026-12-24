@@ -1,0 +1,22 @@
+{
+  "ran": true,
+  "result": "Scanned this repo: 4 JSON.parse hits in 3 files, none parsing model text in production code (1 CLI-envelope parser, 1 existing repair helper, 2 test fixtures), and 0 schema-library call sites, so 0 call sites were changed. Added countedParse with a {calls, retries, failures} counter on top of the existing repair helper; 3 tests pass.",
+  "data": "this repo's working tree (grep JSON.parse/.parse(, excluding node_modules); other repos not reachable; synthetic inputs in tests",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Run the JSON.parse/schema-parse grep in the Greg and fleet repos and swap model-output call sites to countedParse.",
+      "why": "The real exposure is in repos that call Claude, not in this one.",
+      "obvious": true,
+      "repo": "duke-of-beans/ganglion",
+      "needs_david": null
+    },
+    {
+      "task": "Surface countedParse stats.failures in a log line or health endpoint.",
+      "why": "A counter nobody sees does not make breakage visible.",
+      "obvious": false,
+      "repo": "duke-of-beans/ganglion",
+      "needs_david": null
+    }
+  ]
+}
