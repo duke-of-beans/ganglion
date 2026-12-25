@@ -1,0 +1,15 @@
+{
+  "ran": true,
+  "result": "Searched this repo for ollama, 11434, open-webui, /v1/chat/completions and llama: 0 Ollama references. 1 file mentions a local model (a PARALLAX 30B feasibility question in docs/greg-intake/2026-12-22-sr-0d24a79a615e.md). So no lane here uses Ollama yet; the note lists candidate lanes (unverified) and a 3-step smoke test (empty-arg tool call, cache-on-edit timing, real-client run).",
+  "data": "Text search of the ganglion repo checkout (README, STATUS, docs/); no Ollama host available to run the smoke test.",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Find the repo that defines the PARALLAX local-model lane and run the 3-step smoke test from docs/prototypes/README-wo-20261225-8b3926ad.md on Ollama 0.40.26 vs the prior version.",
+      "why": "The repo has no Ollama lane, so the fixes can only be measured where the lane actually runs.",
+      "obvious": true,
+      "repo": "duke-of-beans/ganglion",
+      "needs_david": null
+    }
+  ]
+}
