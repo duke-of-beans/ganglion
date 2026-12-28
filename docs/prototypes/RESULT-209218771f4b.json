@@ -1,0 +1,28 @@
+{
+  "ran": false,
+  "result": null,
+  "data": "Repo grep only: README, STATUS, intake notes and prior prototypes. Found 0 lane configs or system prompts and no llama.cpp or Open WebUI setup, so which lanes share a long prompt is unanswered here.",
+  "not_run_because": "The benchmark needs llama.cpp builds (b13744 and an earlier one), a GGUF model and a GPU. This sandbox has none of them and no network. The lane prompts live outside this repo.",
+  "next": [
+    {
+      "task": "Find the real lane system prompts in ganglion-private and measure their token length",
+      "why": "The gain depends on how long the shared prefix is, and this repo has none of that data.",
+      "obvious": true,
+      "repo": "duke-of-beans/ganglion-private",
+      "needs_david": null
+    },
+    {
+      "task": "Run the two-chat interleaved benchmark in docs/prototypes/README-wo-20261228-c644e5c4.md on b13744 vs the build before it, with --parallel 1",
+      "why": "It is the direct test of the untested claim, using cache_n and prompt_n from the server timings.",
+      "obvious": true,
+      "repo": "duke-of-beans/ganglion",
+      "needs_david": null
+    }
+  ],
+  "needs": {
+    "python": [],
+    "npm": [],
+    "gpu": true,
+    "command": "No script exists yet; the plan is in docs/prototypes/README-wo-20261228-c644e5c4.md and needs llama-server b13744 plus a GGUF model."
+  }
+}
