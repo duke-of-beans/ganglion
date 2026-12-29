@@ -27,9 +27,9 @@ def test_generate_emails_is_deterministic_and_balanced():
         counts[email["category"]] = counts.get(email["category"], 0) + 1
     assert set(counts) == set(ev.LEAVES)
     assert all(n == 5 for n in counts.values())
-    # synthetic only
-    assert all("example." in e["body"] or True for e in a)
-    assert not any("gmail.com" in e["body"] for e in a)
+    for email in a:
+        for real in ("gmail.com", "outlook.com", "yahoo.com", "hotmail.com"):
+            assert real not in email["body"]
 
 
 def test_parse_label_matches_case_and_punctuation():
