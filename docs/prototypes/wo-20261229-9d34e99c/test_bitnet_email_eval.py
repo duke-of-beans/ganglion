@@ -89,6 +89,20 @@ def test_evaluate_with_fake_classifier_reports_schema():
     json.dumps(doc)
 
 
+def test_make_classifier_parses_model_response():
+    class FakeLlama:
+        def __call__(self, prompt, **kwargs):
+            assert "Category:" in prompt
+            return {"choices": [{"text": " invoice-received\n"}], "usage": {"prompt_tokens": 10, "completion_tokens": 2}}
+
+    classify = ev.make_classifier(FakeLlama())
+    out = classify({"subject": "Invoice 1", "body": "Please pay"})
+    assert out["label"] == "invoice-received"
+    assert out["prompt_tokens"] == 10
+    assert out["completion_tokens"] == 2
+    assert out["elapsed_s"] >= 0
+
+
 def test_baseline_labels_and_comparison(tmp_path):
     emails = ev.generate_emails(per_category=1)
     path = tmp_path / "baseline.json"
