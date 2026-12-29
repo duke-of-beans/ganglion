@@ -1,0 +1,37 @@
+{
+  "ran": false,
+  "result": null,
+  "data": "100 deterministic synthetic emails (5 per category, 20 categories) in docs/prototypes/wo-20261229-9d34e99c/bitnet_email_eval.py, no real mail. BitNet b1.58 2B4T GGUF (microsoft/bitnet-b1.58-2B-4T-gguf, ggml-model-i2_s.gguf) was not available.",
+  "not_run_because": "This sandbox has no llama.cpp binary, no BitNet GGUF and no network, so the model could not be run. The harness and its 9 tests are done and pass; needs.command installs llama-cpp-python, downloads the GGUF and writes this result file with accuracy, tokens/sec and peak RSS.",
+  "next": [
+    {
+      "task": "Replace the stand-in LEAF_SPECS taxonomy and email templates in bitnet_email_eval.py with the real Maciejewska catalog, then rerun.",
+      "why": "The 8/12/16/20 categories here are an invented nested stand-in, so accuracy only means something once it matches Greg's actual catalog.",
+      "obvious": true,
+      "repo": "duke-of-beans/ganglion",
+      "needs_david": null
+    },
+    {
+      "task": "Run the lab command on CPU to get real accuracy, tokens/sec and peak RSS for BitNet b1.58 2B4T.",
+      "why": "The feasibility question is unanswered until the model actually classifies the 100 emails on CPU.",
+      "obvious": true,
+      "repo": "duke-of-beans/ganglion",
+      "needs_david": null
+    },
+    {
+      "task": "Export the current poller classifier's labels for the same 100 email ids into baseline.json and rerun with --baseline-labels.",
+      "why": "The lane only wins if BitNet beats the existing classifier it would replace, not if it scores well alone.",
+      "obvious": false,
+      "repo": "duke-of-beans/ganglion-private",
+      "needs_david": null
+    }
+  ],
+  "needs": {
+    "python": [
+      "llama-cpp-python==0.3.2"
+    ],
+    "npm": [],
+    "gpu": false,
+    "command": "python3 docs/prototypes/wo-20261229-9d34e99c/bitnet_email_eval.py --run --fetch-model --out docs/prototypes/RESULT-c9cc31e17a64.json"
+  }
+}
