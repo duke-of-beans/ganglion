@@ -1,0 +1,11 @@
+{
+  "ran": false,
+  "result": null,
+  "data": "repo worktree only; no pitch-verifier or dispatch logs found (no jsonl/log/ndjson files, no 'no JSON object' strings)",
+  "not_run_because": "The logs are not in this sandbox, so no real per-model counts could be produced. Only the script and a unit test were run (1 test passes).",
+  "next": [
+    {"task": "Run node docs/prototypes/wo-20261229-fe37af6d/abstain-score.mjs on Greg's real pitch-verifier and dispatch logs", "why": "This produces the per-model abstain, no-JSON and confident-wrong counts the idea asks for.", "obvious": true, "repo": "duke-of-beans/ganglion", "needs_david": null},
+    {"task": "Have the pitch verifier log confidence and correct on every verdict", "why": "The confidence-vs-correctness curve needs both fields and the script assumes them.", "obvious": false, "repo": "duke-of-beans/ganglion", "needs_david": null}
+  ],
+  "needs": {"python": [], "npm": [], "gpu": false, "command": "node docs/prototypes/wo-20261229-fe37af6d/abstain-score.mjs <verifier-log.jsonl> <dispatch-log.jsonl>"}
+}
