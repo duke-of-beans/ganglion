@@ -1,0 +1,22 @@
+{
+  "ran": true,
+  "result": "Repo grep found 0 llama-server launch lines, 0 pinned builds, 0 --prompt-cache / --slot-save-path flags and 0 cache files, so 0 builds can be shown older than b13808 and cache-enabled status and file modes are unknown from this repo. The only llama.cpp references are prose (README-wo-20261228-c644e5c4) and a llama-cpp-python eval script (wo-20261229-9d34e99c), neither tied to the Dell G7 or the NUC.",
+  "data": "Grep of every file in the ganglion repo for llama-server, llama.cpp, prompt-cache, Dell G7, NUC, .gguf, ollama; glob for service/yml/toml/env/sh/ps1 files found only .github/workflows/gate.yml.",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "On the Dell G7 and the NUC, run 'llama-server --version' and check the unit or launch script for --slot-save-path / --prompt-cache, then record build number and whether it is below b13808.",
+      "why": "The fleet launch configs are not in this repo, so the audit has to read the machines themselves.",
+      "obvious": true,
+      "repo": "duke-of-beans/ganglion",
+      "needs_david": "Needs read access to the Dell G7 and NUC, which is outside this sandbox."
+    },
+    {
+      "task": "Run 'stat -c \"%a %n\"' on the cache directory files on each machine and chmod 600 any that are wider until the b13808 build is pulled.",
+      "why": "Existing cache files from older builds may be world-readable and hold family, health and money chats.",
+      "obvious": true,
+      "repo": "duke-of-beans/ganglion",
+      "needs_david": "Touches files holding private chats on his machines."
+    }
+  ]
+}
