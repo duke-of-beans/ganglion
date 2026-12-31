@@ -1,0 +1,15 @@
+{
+  "ran": true,
+  "result": "Re-ran the JSON.parse/.parse( grep over this worktree only: 9 hits in 5 files (all under docs/prototypes), and 0 are model-output call sites, so 0 were swapped to countedParse (claude-json.mjs parses the CLI envelope, abstain-score.mjs parses local log lines, parse-model-json.mjs is the helper itself). The Greg and fleet repos are not reachable from this sandbox, so the real swap is still undone.",
+  "data": "this repo's working tree only (grep JSON.parse|.parse( in *.js/ts/mjs/cjs); Greg and fleet repos not accessible",
+  "not_run_because": "Greg and fleet repos are outside this worktree and cannot be read here.",
+  "next": [
+    {
+      "task": "Dispatch the same grep (JSON.parse, .safeParse(, .parse( on model text) against Gregore-private and each fleet repo that calls Claude, and swap model-output sites to countedParse.",
+      "why": "The exposure is in repos that call Claude, and this sandbox only sees this one.",
+      "obvious": true,
+      "repo": "duke-of-beans/Gregore-private",
+      "needs_david": null
+    }
+  ]
+}
