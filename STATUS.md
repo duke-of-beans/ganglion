@@ -2,12 +2,12 @@
 
 Status: infra
 Last Updated: 2026-12-31
-Last Recorded: wo-20261231-6cd59b1f — Greg did: Next step: Claude 5.6 structured-output failures bill you; add a repair-and-retry wrapper
+Last Recorded: wo-20261231-ddfe52cc — Knowledge: Sentinel memory fix of 2026-12-31
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-31T19:04:38.935Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-31T22:40:32.626Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** ganglion (GANGLION, infra)
 
@@ -16,6 +16,7 @@ _Generated 2026-12-31T19:04:38.935Z from the work-order store. Done means verifi
 - `wo-20261219-a7014259` **G7 admin effector reports exit-code evidence (false unverified-burst)** (ganglion) — kicked up: "deployed, not in use for 48h: no real use of effector:g7-admin since it shipped. Is it used, or does it still need wiring?"
 - `wo-20261220-566a2049` **Greg did: Next step: Claude Code's new earlier_results may change what Greg's headless runs return** (ganglion) — kicked up: "duke-of-beans/ganglion-private#270 clean-context review asks for changes: The PR adds only a result file documenting that the fixture does not exist; it does n…"
 - `wo-20261225-8b3926ad` **Greg did: Ollama 0.40.26 speeds Claude Code on local models and fixes tool calls** (ganglion) — kicked up: "duke-of-beans/ganglion#146 clean-context review asks for changes: The order requires a measured test to have run and recorded its result; this PR only records …"
+- `wo-20261231-aa1909c2` **Greg did: Next step: Update Agent SDKs and Claude Code together: Windows rm check** (ganglion) — kicked up: "duke-of-beans/ganglion#164 clean-context review asks for changes: The PR only records a search result and does not perform the requested bump of claude-agent-s…"
 
 ### In flight
 
@@ -45,6 +46,7 @@ _Generated 2026-12-31T19:04:38.935Z from the work-order store. Done means verifi
 | `wo-20261224-a8373d7f` | ganglion | drafted | Greg gets it himself: Greg's pitch-verifier logs: how often it returns no JSON, and with which model. | 2026-12-24 |
 | `wo-20261226-38eed2b4` | ganglion | drafted | Prototype for a pitch: GLM-5.4 and Kimi 3.2 Flash could clear your backlog while credit is capped | 2026-12-26 |
 | `wo-20261227-e433c460` | ganglion | drafted | Greg did: Three identical self-repair-failed incidents on g7-wsl: is the brief seeing one? | 2026-12-27 |
+| `wo-20261231-63c16cef` | ganglion | dispatched | Sentinel memory: agent scratch on disk, CI runners on demand and staying that way | 2026-12-31 |
 | `wo-20261231-ce6a4d70` | ganglion | drafted | Greg did: llama.cpp's Anthropic endpoint fix could let Claude tools use a local model | 2026-12-31 |
 
 ### Receipts
@@ -57,6 +59,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-31 `wo-20261231-ddfe52cc` **Knowledge: Sentinel memory fix of 2026-12-31** (ganglion) — [duke-of-beans/ops-context#665](https://github.com/duke-of-beans/ops-context/pull/665) · merged, checks green
 - 2026-12-31 `wo-20261231-6cd59b1f` **Greg did: Next step: Claude 5.6 structured-output failures bill you; add a repair-and-retry wrapper** (ganglion) — [duke-of-beans/ganglion#162](https://github.com/duke-of-beans/ganglion/pull/162) · merged, checks green
 - 2026-12-30 `wo-20261230-c33f0a38` **Prototype for a pitch: llama.cpp now writes prompt-cache files private (mode 0600)** (ganglion) — [duke-of-beans/ganglion#160](https://github.com/duke-of-beans/ganglion/pull/160) · merged, checks green
 - 2026-12-29 `wo-20261229-fe37af6d` **Greg did: Make Greg's confident 'I don't know' a measurable score** (ganglion) — [duke-of-beans/ganglion#158](https://github.com/duke-of-beans/ganglion/pull/158) · merged, checks green
@@ -106,7 +109,6 @@ None.
 - 2026-12-19 `wo-20261219-9b42be28` **Greg did: g7-wsl keeps failing self-repair; check your healing-commands poller** (ganglion) — [duke-of-beans/ganglion#106](https://github.com/duke-of-beans/ganglion/pull/106) · merged, checks green
 - 2026-12-19 `wo-20261219-9d28e694` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — observe
 - 2026-12-18 `wo-20261218-491b0a83` **Fleet incident: unverified-burst** (ganglion) — observe
-- 2026-12-18 `wo-20261218-32b1549a` **Fleet incident: self-repair-failed (g7-wsl)** (ganglion) — observe
 
-<!-- work-orders:recorded wo-20261202-3dc42b96 wo-20261207-0d84c342 wo-20261208-bbc02925 wo-20261218-32b1549a wo-20261218-491b0a83 wo-20261219-31286416 wo-20261219-6e9b4c4b wo-20261219-9b42be28 wo-20261219-9d28e694 wo-20261219-d2fff32c wo-20261219-eec17dab wo-20261219-f06e6930 wo-20261219-f2691e3c wo-20261220-1c0d434b wo-20261220-5d099b42 wo-20261220-6438906f wo-20261220-650cebf3 wo-20261220-7535efb3 wo-20261220-8e0f4a01 wo-20261220-9088c7a6 wo-20261220-9717e3f0 wo-20261220-9818c1ce wo-20261220-d68a2eab wo-20261220-dd89988c wo-20261220-decc7bf4 wo-20261220-e23b68f8 wo-20261221-6ae20ce5 wo-20261221-76e4384f wo-20261221-b1ee2b89 wo-20261221-d6df8685 wo-20261222-0657d681 wo-20261222-572f1fd0 wo-20261222-ee0ec5c1 wo-20261223-069c9857 wo-20261223-31fe9cf4 wo-20261223-93b1e286 wo-20261224-0e8c4288 wo-20261224-3468d495 wo-20261224-5cea5787 wo-20261225-08082e12 wo-20261225-99b3b2e2 wo-20261226-b11c75d2 wo-20261227-8dd84575 wo-20261228-b16083a7 wo-20261228-c644e5c4 wo-20261228-fe2da7f9 wo-20261229-9d34e99c wo-20261229-fe37af6d wo-20261230-c33f0a38 wo-20261231-6cd59b1f -->
+<!-- work-orders:recorded wo-20261202-3dc42b96 wo-20261207-0d84c342 wo-20261208-bbc02925 wo-20261218-491b0a83 wo-20261219-31286416 wo-20261219-6e9b4c4b wo-20261219-9b42be28 wo-20261219-9d28e694 wo-20261219-d2fff32c wo-20261219-eec17dab wo-20261219-f06e6930 wo-20261219-f2691e3c wo-20261220-1c0d434b wo-20261220-5d099b42 wo-20261220-6438906f wo-20261220-650cebf3 wo-20261220-7535efb3 wo-20261220-8e0f4a01 wo-20261220-9088c7a6 wo-20261220-9717e3f0 wo-20261220-9818c1ce wo-20261220-d68a2eab wo-20261220-dd89988c wo-20261220-decc7bf4 wo-20261220-e23b68f8 wo-20261221-6ae20ce5 wo-20261221-76e4384f wo-20261221-b1ee2b89 wo-20261221-d6df8685 wo-20261222-0657d681 wo-20261222-572f1fd0 wo-20261222-ee0ec5c1 wo-20261223-069c9857 wo-20261223-31fe9cf4 wo-20261223-93b1e286 wo-20261224-0e8c4288 wo-20261224-3468d495 wo-20261224-5cea5787 wo-20261225-08082e12 wo-20261225-99b3b2e2 wo-20261226-b11c75d2 wo-20261227-8dd84575 wo-20261228-b16083a7 wo-20261228-c644e5c4 wo-20261228-fe2da7f9 wo-20261229-9d34e99c wo-20261229-fe37af6d wo-20261230-c33f0a38 wo-20261231-6cd59b1f wo-20261231-ddfe52cc -->
 <!-- work-orders:end -->
