@@ -1,0 +1,15 @@
+{
+  "ran": false,
+  "result": null,
+  "data": "none: this repo (git ls-files) has no orb-dark-sim.mjs and no Drift orb code",
+  "not_run_because": "orb-dark-sim.mjs is not in this checkout, so there is no sim to add a fused lit test to or to compare dark fractions against. It probably lives in the Drift repo.",
+  "next": [
+    {
+      "task": "Re-dispatch this order against the Drift repo that contains orb-dark-sim.mjs: add the fused lit test behind a flag and diff the dark fractions flag-on vs flag-off.",
+      "why": "The sim file is not in this repo, so the check cannot run here.",
+      "obvious": true,
+      "repo": "duke-of-beans/drift",
+      "needs_david": null
+    }
+  ]
+}
