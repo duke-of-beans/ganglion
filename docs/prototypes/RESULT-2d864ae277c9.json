@@ -1,0 +1,15 @@
+{
+  "ran": false,
+  "result": null,
+  "data": "none: orb-dark-sim.mjs and the earlier early-exit orb-update prototype do not exist anywhere in this worktree (glob and grep for orb-dark-sim, Poisson, GATED_DELTA, early-exit all returned nothing)",
+  "not_run_because": "The Poisson tap-trace generator (orb-dark-sim.mjs) and the early-exit orb update code from the prior order are not in this repo, so there are no real traces to benchmark and inventing them would reproduce the random-trace problem.",
+  "next": [
+    {
+      "task": "Locate the repo containing orb-dark-sim.mjs and the early-exit orb update, then add a benchmark that replays its Poisson tap traces stored newest-first against random-order traces and reports the early-exit speedup for each.",
+      "why": "The speedup depends on trace order, and this worktree lacks both the sim and the prototype needed to measure it.",
+      "obvious": true,
+      "repo": "duke-of-beans/drift",
+      "needs_david": null
+    }
+  ]
+}
